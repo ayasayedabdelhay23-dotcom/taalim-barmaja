@@ -1235,9 +1235,8 @@ ul { margin: 0 0 1em; padding-inline-start: 1.2em; }
 .video-embed {
     position: relative;
     width: 100%;
-    aspect-ratio: 16 / 9;
-    border-radius: var(--radius);
-    overflow: hidden;
+    height: 0;
+    padding-bottom: 56.25%;
     background: #0d1b2a;
     margin-bottom: 22px;
 }
