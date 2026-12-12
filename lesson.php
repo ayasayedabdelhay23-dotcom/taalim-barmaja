@@ -72,8 +72,8 @@ require __DIR__ . '/includes/header.php';
                     <div class="video-embed">
                         <iframe src="https://www.youtube-nocookie.com/embed/<?php echo e($lesson['youtube_id']); ?>"
                                 title="فيديو شرح: <?php echo e($lesson['title']); ?>"
-                                loading="lazy" allowfullscreen
-                                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                width="560" height="315" allowfullscreen
+                                allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share"
                                 referrerpolicy="strict-origin-when-cross-origin"></iframe>
                     </div>
                 </div>
