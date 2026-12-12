@@ -1,0 +1,4 @@
+# منع الوصول المباشر للملفات المرفوعة
+Require all denied
+Order allow,deny
+Deny from all

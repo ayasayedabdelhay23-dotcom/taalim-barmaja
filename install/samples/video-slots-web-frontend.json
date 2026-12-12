@@ -1,0 +1,44 @@
+[
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 1,
+  "lesson_title": "مقدمة HTML وهيكل صفحة الويب والوسوم الأساسية",
+  "video_id": ""
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 2,
+  "lesson_title": "الروابط والصور والقوائم والجداول والنماذج في HTML",
+  "video_id": ""
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 3,
+  "lesson_title": "أساسيات CSS والاختيارات والألوان والخطوط",
+  "video_id": ""
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 4,
+  "lesson_title": "نموذج الصندوق والتخطيط باستخدام Flexbox",
+  "video_id": ""
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 5,
+  "lesson_title": "التصميم المتجاوب وتنسيق الصفحات لمختلف الشاشات",
+  "video_id": ""
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 6,
+  "lesson_title": "أساسيات JavaScript والمتغيرات والدوال والأحداث والتعامل مع DOM",
+  "video_id": ""
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 7,
+  "lesson_title": "مشروع عملي متكامل: إنشاء صفحة ويب تفاعلية باستخدام HTML وCSS وJavaScript",
+  "video_id": ""
+ }
+]

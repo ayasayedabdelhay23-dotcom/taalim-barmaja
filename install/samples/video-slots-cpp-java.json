@@ -1,0 +1,74 @@
+[
+ {
+  "course_id": "cpp-basics",
+  "lesson_global_order": 1,
+  "lesson_title": "مقدمة إلى لغة C++ وتجهيز بيئة العمل وكتابة أول برنامج",
+  "video_id": ""
+ },
+ {
+  "course_id": "cpp-basics",
+  "lesson_global_order": 2,
+  "lesson_title": "المتغيرات وأنواع البيانات والعمليات الحسابية",
+  "video_id": ""
+ },
+ {
+  "course_id": "cpp-basics",
+  "lesson_global_order": 3,
+  "lesson_title": "الشروط والحلقات التكرارية في C++",
+  "video_id": ""
+ },
+ {
+  "course_id": "cpp-basics",
+  "lesson_global_order": 4,
+  "lesson_title": "الدوال والمصفوفات والنصوص في C++",
+  "video_id": ""
+ },
+ {
+  "course_id": "cpp-basics",
+  "lesson_global_order": 5,
+  "lesson_title": "المؤشرات والمراجع وإدارة الذاكرة بصورة مبسطة",
+  "video_id": ""
+ },
+ {
+  "course_id": "cpp-basics",
+  "lesson_global_order": 6,
+  "lesson_title": "مشروع تطبيقي متكامل: إنشاء برنامج إدارة الطلاب باستخدام الكلاسات",
+  "video_id": ""
+ },
+ {
+  "course_id": "java-basics",
+  "lesson_global_order": 1,
+  "lesson_title": "التعرف على Java وتجهيز بيئة العمل وكتابة أول برنامج",
+  "video_id": ""
+ },
+ {
+  "course_id": "java-basics",
+  "lesson_global_order": 2,
+  "lesson_title": "المتغيرات وأنواع البيانات والعمليات الحسابية",
+  "video_id": ""
+ },
+ {
+  "course_id": "java-basics",
+  "lesson_global_order": 3,
+  "lesson_title": "الجمل الشرطية والحلقات التكرارية في Java",
+  "video_id": ""
+ },
+ {
+  "course_id": "java-basics",
+  "lesson_global_order": 4,
+  "lesson_title": "الدوال والمصفوفات في Java",
+  "video_id": ""
+ },
+ {
+  "course_id": "java-basics",
+  "lesson_global_order": 5,
+  "lesson_title": "أساسيات البرمجة كائنية التوجه والكلاسات والكائنات",
+  "video_id": ""
+ },
+ {
+  "course_id": "java-basics",
+  "lesson_global_order": 6,
+  "lesson_title": "مشروع تطبيقي متكامل: إنشاء برنامج إدارة الطلاب باستخدام Java",
+  "video_id": ""
+ }
+]

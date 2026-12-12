@@ -1,0 +1,38 @@
+[
+ {
+  "course_id": "cybersecurity-basics",
+  "lesson_global_order": 1,
+  "lesson_title": "مفهوم الأمن السيبراني ومصطلحاته الأساسية ومثلث الحماية CIA",
+  "video_id": ""
+ },
+ {
+  "course_id": "cybersecurity-basics",
+  "lesson_global_order": 2,
+  "lesson_title": "أنواع التهديدات الرقمية والفرق بين الحماية الشخصية والمؤسسية",
+  "video_id": ""
+ },
+ {
+  "course_id": "cybersecurity-basics",
+  "lesson_global_order": 3,
+  "lesson_title": "التصيّد والهندسة الاجتماعية وكيفية اكتشاف محاولات الاحتيال",
+  "video_id": ""
+ },
+ {
+  "course_id": "cybersecurity-basics",
+  "lesson_global_order": 4,
+  "lesson_title": "كلمات المرور والمصادقة متعددة العوامل وإدارة الوصول",
+  "video_id": ""
+ },
+ {
+  "course_id": "cybersecurity-basics",
+  "lesson_global_order": 5,
+  "lesson_title": "تحديثات الأنظمة والنسخ الاحتياطي وحماية الأجهزة والشبكات",
+  "video_id": ""
+ },
+ {
+  "course_id": "cybersecurity-basics",
+  "lesson_global_order": 6,
+  "lesson_title": "الخصوصية والاستجابة للحوادث الأمنية والمسار المهني في الأمن السيبراني",
+  "video_id": ""
+ }
+]

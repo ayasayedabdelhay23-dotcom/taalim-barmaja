@@ -1,0 +1,254 @@
+[
+ {
+  "course_id": "access-basics",
+  "lesson_global_order": 1,
+  "lesson_title": "مقدمة في قواعد البيانات والتعرف على Microsoft Access",
+  "video_id": ""
+ },
+ {
+  "course_id": "access-basics",
+  "lesson_global_order": 2,
+  "lesson_title": "إنشاء الجداول وأنواع البيانات والمفتاح الأساسي والعلاقات",
+  "video_id": ""
+ },
+ {
+  "course_id": "access-basics",
+  "lesson_global_order": 3,
+  "lesson_title": "الاستعلامات Queries واستخراج البيانات باستخدام المعايير",
+  "video_id": ""
+ },
+ {
+  "course_id": "access-basics",
+  "lesson_global_order": 4,
+  "lesson_title": "النماذج Forms لإدخال البيانات وتعديلها",
+  "video_id": ""
+ },
+ {
+  "course_id": "access-basics",
+  "lesson_global_order": 5,
+  "lesson_title": "التقارير Reports وتجهيز البيانات للطباعة",
+  "video_id": ""
+ },
+ {
+  "course_id": "access-basics",
+  "lesson_global_order": 6,
+  "lesson_title": "المشروع العملي النهائي: إنشاء قاعدة بيانات متكاملة لإدارة متجر",
+  "video_id": ""
+ },
+ {
+  "course_id": "ccna-intro",
+  "lesson_global_order": 1,
+  "lesson_title": "ما هي شهادة CCNA والمسار المهني ومحتواها العام؟",
+  "video_id": ""
+ },
+ {
+  "course_id": "ccna-intro",
+  "lesson_global_order": 2,
+  "lesson_title": "طبقات الشبكات وعناوين IPv4 وIPv6",
+  "video_id": ""
+ },
+ {
+  "course_id": "ccna-intro",
+  "lesson_global_order": 3,
+  "lesson_title": "الإعداد الأساسي لأجهزة Cisco: اسم الجهاز وكلمات المرور والواجهات وSSH",
+  "video_id": ""
+ },
+ {
+  "course_id": "ccna-intro",
+  "lesson_global_order": 4,
+  "lesson_title": "التوجيه الساكن والبوابة الافتراضية",
+  "video_id": ""
+ },
+ {
+  "course_id": "ccna-intro",
+  "lesson_global_order": 5,
+  "lesson_title": "أساسيات أمان أجهزة Cisco: Port Security وACL",
+  "video_id": ""
+ },
+ {
+  "course_id": "ccna-intro",
+  "lesson_global_order": 6,
+  "lesson_title": "المراجعة العملية الشاملة والاستعداد لامتحان CCNA",
+  "video_id": ""
+ },
+ {
+  "course_id": "outlook-basics",
+  "lesson_global_order": 1,
+  "lesson_title": "مقدمة إلى Outlook والتعرف على الواجهة وإنشاء الحساب",
+  "video_id": ""
+ },
+ {
+  "course_id": "outlook-basics",
+  "lesson_global_order": 2,
+  "lesson_title": "إنشاء رسائل البريد الإلكتروني وإرسالها واستقبالها والرد عليها",
+  "video_id": ""
+ },
+ {
+  "course_id": "outlook-basics",
+  "lesson_global_order": 3,
+  "lesson_title": "إنشاء المجلدات وتنظيم الرسائل والبحث المتقدم والقواعد (Rules)",
+  "video_id": ""
+ },
+ {
+  "course_id": "outlook-basics",
+  "lesson_global_order": 4,
+  "lesson_title": "المرفقات والتوقيع والردود التلقائية في Outlook",
+  "video_id": ""
+ },
+ {
+  "course_id": "outlook-basics",
+  "lesson_global_order": 5,
+  "lesson_title": "التقويم والمواعيد ودعوات الاجتماعات وإدارة المهام والملاحظات",
+  "video_id": ""
+ },
+ {
+  "course_id": "outlook-basics",
+  "lesson_global_order": 6,
+  "lesson_title": "مشروع عملي متكامل: تنظيم صندوق البريد وتقويم أسبوع عمل كامل",
+  "video_id": ""
+ },
+ {
+  "course_id": "powerpoint-basics",
+  "lesson_global_order": 1,
+  "lesson_title": "التعرف على واجهة PowerPoint وإنشاء عرض تقديمي جديد",
+  "video_id": ""
+ },
+ {
+  "course_id": "powerpoint-basics",
+  "lesson_global_order": 2,
+  "lesson_title": "إضافة النصوص والصور والأشكال والجداول والمخططات",
+  "video_id": ""
+ },
+ {
+  "course_id": "powerpoint-basics",
+  "lesson_global_order": 3,
+  "lesson_title": "التصميم والثيمات والألوان والخطوط",
+  "video_id": ""
+ },
+ {
+  "course_id": "powerpoint-basics",
+  "lesson_global_order": 4,
+  "lesson_title": "الانتقالات والحركات وتوقيت العرض",
+  "video_id": ""
+ },
+ {
+  "course_id": "powerpoint-basics",
+  "lesson_global_order": 5,
+  "lesson_title": "تشغيل العرض ومراجعته وحفظه وتصديره",
+  "video_id": ""
+ },
+ {
+  "course_id": "powerpoint-basics",
+  "lesson_global_order": 6,
+  "lesson_title": "المشروع النهائي: إنشاء عرض تقديمي احترافي متكامل",
+  "video_id": ""
+ },
+ {
+  "course_id": "router-switch-setup",
+  "lesson_global_order": 1,
+  "lesson_title": "الفرق بين الراوتر والسويتش وأدوار كل جهاز في الشبكة",
+  "video_id": ""
+ },
+ {
+  "course_id": "router-switch-setup",
+  "lesson_global_order": 2,
+  "lesson_title": "توصيل أجهزة الشبكة والدخول إلى إعدادات الراوتر والسويتش",
+  "video_id": ""
+ },
+ {
+  "course_id": "router-switch-setup",
+  "lesson_global_order": 3,
+  "lesson_title": "إعداد منافذ السويتش والشبكة المحلية",
+  "video_id": ""
+ },
+ {
+  "course_id": "router-switch-setup",
+  "lesson_global_order": 4,
+  "lesson_title": "إنشاء VLAN وتقسيم شبكة المكتب",
+  "video_id": ""
+ },
+ {
+  "course_id": "router-switch-setup",
+  "lesson_global_order": 5,
+  "lesson_title": "تأمين الراوتر والسويتش وحماية الشبكة",
+  "video_id": ""
+ },
+ {
+  "course_id": "router-switch-setup",
+  "lesson_global_order": 6,
+  "lesson_title": "مشروع عملي متكامل: تجهيز شبكة مكتب صغير من الصفر",
+  "video_id": ""
+ },
+ {
+  "course_id": "tcp-ip",
+  "lesson_global_order": 1,
+  "lesson_title": "ما هي مجموعة بروتوكولات TCP/IP ونموذج الطبقات؟",
+  "video_id": ""
+ },
+ {
+  "course_id": "tcp-ip",
+  "lesson_global_order": 2,
+  "lesson_title": "عناوين IPv4 وتقسيمها والفرق بين IPv4 وIPv6",
+  "video_id": ""
+ },
+ {
+  "course_id": "tcp-ip",
+  "lesson_global_order": 3,
+  "lesson_title": "بروتوكولا TCP وUDP وأرقام المنافذ",
+  "video_id": ""
+ },
+ {
+  "course_id": "tcp-ip",
+  "lesson_global_order": 4,
+  "lesson_title": "بروتوكولات الشبكة العملية: ARP وICMP وDHCP وDNS",
+  "video_id": ""
+ },
+ {
+  "course_id": "tcp-ip",
+  "lesson_global_order": 5,
+  "lesson_title": "التوجيه والبوابة الافتراضية وتقسيم الشبكات عمليًا",
+  "video_id": ""
+ },
+ {
+  "course_id": "tcp-ip",
+  "lesson_global_order": 6,
+  "lesson_title": "مشروع عملي: تحليل اتصال حقيقي باستخدام أوامر الشبكة",
+  "video_id": ""
+ },
+ {
+  "course_id": "word-basics",
+  "lesson_global_order": 1,
+  "lesson_title": "التعرف على واجهة Word وإنشاء المستندات والكتابة والتنسيق الأساسي",
+  "video_id": ""
+ },
+ {
+  "course_id": "word-basics",
+  "lesson_global_order": 2,
+  "lesson_title": "تنسيق الفقرات والمسافات والأنماط Styles وإنشاء مستند منظم",
+  "video_id": ""
+ },
+ {
+  "course_id": "word-basics",
+  "lesson_global_order": 3,
+  "lesson_title": "إنشاء الجداول وإدراج الصور والأشكال وتنسيقها",
+  "video_id": ""
+ },
+ {
+  "course_id": "word-basics",
+  "lesson_global_order": 4,
+  "lesson_title": "الترويسة والتذييل وأرقام الصفحات والمراجع والفهرس والتدقيق الإملائي",
+  "video_id": ""
+ },
+ {
+  "course_id": "word-basics",
+  "lesson_global_order": 5,
+  "lesson_title": "القوالب الجاهزة والدمج البريدي Mail Merge لإنشاء المستندات الجماعية",
+  "video_id": ""
+ },
+ {
+  "course_id": "word-basics",
+  "lesson_global_order": 6,
+  "lesson_title": "المشروع النهائي: إعداد مستند احترافي كامل وطباعته وتصديره PDF",
+  "video_id": ""
+ }
+]

@@ -1,0 +1,777 @@
+[
+ {
+  "course_id": "access-basics",
+  "lesson_global_order": 1,
+  "video_id": "7u9x0nTkP4k"
+ },
+ {
+  "course_id": "access-basics",
+  "lesson_global_order": 2,
+  "video_id": "TLyMAdLCLkk"
+ },
+ {
+  "course_id": "access-basics",
+  "lesson_global_order": 3,
+  "video_id": "_o4n-WTYHJ4"
+ },
+ {
+  "course_id": "access-basics",
+  "lesson_global_order": 4,
+  "video_id": "MfSq2KE1W1I"
+ },
+ {
+  "course_id": "access-basics",
+  "lesson_global_order": 5,
+  "video_id": "u5VKHHURvbs"
+ },
+ {
+  "course_id": "access-basics",
+  "lesson_global_order": 6,
+  "video_id": "YP3R7CNI0w8"
+ },
+ {
+  "course_id": "ai-applications",
+  "lesson_global_order": 1,
+  "video_id": "2V_TLEW34cg"
+ },
+ {
+  "course_id": "ai-applications",
+  "lesson_global_order": 2,
+  "video_id": "99dnktVT-t4"
+ },
+ {
+  "course_id": "ai-applications",
+  "lesson_global_order": 3,
+  "video_id": "szVK9A5rcAo"
+ },
+ {
+  "course_id": "ai-applications",
+  "lesson_global_order": 4,
+  "video_id": "_fzWxAstVCg"
+ },
+ {
+  "course_id": "algorithmic-thinking",
+  "lesson_global_order": 1,
+  "video_id": "IYEkbGhabfk"
+ },
+ {
+  "course_id": "algorithmic-thinking",
+  "lesson_global_order": 2,
+  "video_id": "sHhVsGQz9MI"
+ },
+ {
+  "course_id": "algorithmic-thinking",
+  "lesson_global_order": 3,
+  "video_id": "qxhfkoDGGZc"
+ },
+ {
+  "course_id": "algorithmic-thinking",
+  "lesson_global_order": 4,
+  "video_id": "EnodMqJuQEo"
+ },
+ {
+  "course_id": "algorithmic-thinking",
+  "lesson_global_order": 5,
+  "video_id": "P0BKnAP9xoQ"
+ },
+ {
+  "course_id": "ccna-intro",
+  "lesson_global_order": 1,
+  "video_id": "JaLlJ2hUXC8"
+ },
+ {
+  "course_id": "ccna-intro",
+  "lesson_global_order": 2,
+  "video_id": "61kRxdZ5p-o"
+ },
+ {
+  "course_id": "ccna-intro",
+  "lesson_global_order": 3,
+  "video_id": "GZu-yacJpTY"
+ },
+ {
+  "course_id": "ccna-intro",
+  "lesson_global_order": 4,
+  "video_id": "Nqm7JbM0i9k"
+ },
+ {
+  "course_id": "ccna-intro",
+  "lesson_global_order": 5,
+  "video_id": "7QbXVXTvyjI"
+ },
+ {
+  "course_id": "ccna-intro",
+  "lesson_global_order": 6,
+  "video_id": "6QgVj0Y2eD8"
+ },
+ {
+  "course_id": "cpp-basics",
+  "lesson_global_order": 1,
+  "video_id": "xo1R1nYM4aw"
+ },
+ {
+  "course_id": "cpp-basics",
+  "lesson_global_order": 2,
+  "video_id": "FBjOHTuOIqo"
+ },
+ {
+  "course_id": "cpp-basics",
+  "lesson_global_order": 3,
+  "video_id": "YjiSuzc2pAM"
+ },
+ {
+  "course_id": "cpp-basics",
+  "lesson_global_order": 4,
+  "video_id": "9CeQHw1J2Xs"
+ },
+ {
+  "course_id": "cpp-basics",
+  "lesson_global_order": 5,
+  "video_id": "f7I4cnJ5KJo"
+ },
+ {
+  "course_id": "cybersecurity-basics",
+  "lesson_global_order": 1,
+  "video_id": "F6jvnsKW1Hs"
+ },
+ {
+  "course_id": "cybersecurity-basics",
+  "lesson_global_order": 2,
+  "video_id": "gmOaz5WbBt8"
+ },
+ {
+  "course_id": "cybersecurity-basics",
+  "lesson_global_order": 3,
+  "video_id": "SZrdQpg5E0k"
+ },
+ {
+  "course_id": "cybersecurity-basics",
+  "lesson_global_order": 4,
+  "video_id": "4a1KNAJtpXs"
+ },
+ {
+  "course_id": "cybersecurity-basics",
+  "lesson_global_order": 5,
+  "video_id": "tHf8F5jiZmQ"
+ },
+ {
+  "course_id": "cybersecurity-basics",
+  "lesson_global_order": 6,
+  "video_id": "cEXFMrqu-_A"
+ },
+ {
+  "course_id": "data-entry",
+  "lesson_global_order": 1,
+  "video_id": "hXGgY4FwNvc"
+ },
+ {
+  "course_id": "data-entry",
+  "lesson_global_order": 2,
+  "video_id": "1sEAjk4Cl6Y"
+ },
+ {
+  "course_id": "data-entry",
+  "lesson_global_order": 3,
+  "video_id": "EEfUKvLLbQs"
+ },
+ {
+  "course_id": "data-entry",
+  "lesson_global_order": 4,
+  "video_id": "VbCHUItCjpM"
+ },
+ {
+  "course_id": "data-entry",
+  "lesson_global_order": 5,
+  "video_id": "oEp2gWyeocs"
+ },
+ {
+  "course_id": "data-entry",
+  "lesson_global_order": 6,
+  "video_id": "a6DCQ3-m0jE"
+ },
+ {
+  "course_id": "desktop-app",
+  "lesson_global_order": 1,
+  "video_id": "kPOm5OqHqWM"
+ },
+ {
+  "course_id": "desktop-app",
+  "lesson_global_order": 2,
+  "video_id": "PtJin9wllDY"
+ },
+ {
+  "course_id": "desktop-app",
+  "lesson_global_order": 3,
+  "video_id": "mvv0In15NJE"
+ },
+ {
+  "course_id": "desktop-app",
+  "lesson_global_order": 4,
+  "video_id": "80-OAOZQOew"
+ },
+ {
+  "course_id": "desktop-app",
+  "lesson_global_order": 5,
+  "video_id": "UokVrMqeu4o"
+ },
+ {
+  "course_id": "desktop-app",
+  "lesson_global_order": 6,
+  "video_id": "OM0qcZRIfSg"
+ },
+ {
+  "course_id": "embedded-systems",
+  "lesson_global_order": 1,
+  "video_id": "tfvtvwaKiYQ"
+ },
+ {
+  "course_id": "embedded-systems",
+  "lesson_global_order": 2,
+  "video_id": "aPi_Bm5DWFo"
+ },
+ {
+  "course_id": "embedded-systems",
+  "lesson_global_order": 3,
+  "video_id": "znknG3PRWMA"
+ },
+ {
+  "course_id": "embedded-systems",
+  "lesson_global_order": 4,
+  "video_id": "xCEQaYbR7XM"
+ },
+ {
+  "course_id": "embedded-systems",
+  "lesson_global_order": 5,
+  "video_id": "aw9dZ0yUgRQ"
+ },
+ {
+  "course_id": "excel-basics",
+  "lesson_global_order": 1,
+  "video_id": "uRs8_EJqTFo"
+ },
+ {
+  "course_id": "excel-basics",
+  "lesson_global_order": 2,
+  "video_id": "Ums9AmI9iDM"
+ },
+ {
+  "course_id": "excel-basics",
+  "lesson_global_order": 3,
+  "video_id": "HRIvqLbBhZw"
+ },
+ {
+  "course_id": "excel-basics",
+  "lesson_global_order": 4,
+  "video_id": "l5QZlN7HfNE"
+ },
+ {
+  "course_id": "excel-basics",
+  "lesson_global_order": 5,
+  "video_id": "4tMORHaUbZA"
+ },
+ {
+  "course_id": "excel-basics",
+  "lesson_global_order": 6,
+  "video_id": "GPb7PALOjt4"
+ },
+ {
+  "course_id": "excel-basics",
+  "lesson_global_order": 7,
+  "video_id": "DHcdXd-phx8"
+ },
+ {
+  "course_id": "excel-basics",
+  "lesson_global_order": 8,
+  "video_id": "XFeBAHknzOU"
+ },
+ {
+  "course_id": "fullstack-form-to-db",
+  "lesson_global_order": 1,
+  "video_id": "GweN3a0vKlo"
+ },
+ {
+  "course_id": "fullstack-form-to-db",
+  "lesson_global_order": 2,
+  "video_id": "oO0a7tQcGps"
+ },
+ {
+  "course_id": "fullstack-form-to-db",
+  "lesson_global_order": 4,
+  "video_id": "Li62dfCD3nY"
+ },
+ {
+  "course_id": "fullstack-form-to-db",
+  "lesson_global_order": 5,
+  "video_id": "6tLeMfOxIyA"
+ },
+ {
+  "course_id": "git-github",
+  "lesson_global_order": 1,
+  "video_id": "ACOiGZoqC8w"
+ },
+ {
+  "course_id": "git-github",
+  "lesson_global_order": 2,
+  "video_id": "_ahnJcHuBW4"
+ },
+ {
+  "course_id": "git-github",
+  "lesson_global_order": 3,
+  "video_id": "po_TPNjxgwY"
+ },
+ {
+  "course_id": "git-github",
+  "lesson_global_order": 4,
+  "video_id": "IamCt_2SB3A"
+ },
+ {
+  "course_id": "git-github",
+  "lesson_global_order": 5,
+  "video_id": "G_NcIuspY4E"
+ },
+ {
+  "course_id": "git-github",
+  "lesson_global_order": 6,
+  "video_id": "n43bagVuJPU"
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 1,
+  "video_id": "vHC31DcmPEo"
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 3,
+  "video_id": "-by4Tj0XBBk"
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 4,
+  "video_id": "-p45d6ESaZw"
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 5,
+  "video_id": "Zy2NI4uA1YE"
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 6,
+  "video_id": "mfU8FOKgLso"
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 7,
+  "video_id": "cI97ZNYcpDk"
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 8,
+  "video_id": "R8mXZ_x-JvQ"
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 9,
+  "video_id": "q6tUCEUqxTQ"
+ },
+ {
+  "course_id": "java-basics",
+  "lesson_global_order": 1,
+  "video_id": "wJKgqYj4mtU"
+ },
+ {
+  "course_id": "java-basics",
+  "lesson_global_order": 2,
+  "video_id": "mY8yxPP9_AE"
+ },
+ {
+  "course_id": "java-basics",
+  "lesson_global_order": 3,
+  "video_id": "EDhPw1OI-KY"
+ },
+ {
+  "course_id": "java-basics",
+  "lesson_global_order": 4,
+  "video_id": "izzJtoZnbHY"
+ },
+ {
+  "course_id": "java-basics",
+  "lesson_global_order": 5,
+  "video_id": "FaaM6uVbuJM"
+ },
+ {
+  "course_id": "linux-basics",
+  "lesson_global_order": 1,
+  "video_id": "fxdnT9JbQUs"
+ },
+ {
+  "course_id": "linux-basics",
+  "lesson_global_order": 2,
+  "video_id": "vrYCXNKtdSQ"
+ },
+ {
+  "course_id": "linux-basics",
+  "lesson_global_order": 3,
+  "video_id": "WYVSo7sUwYU"
+ },
+ {
+  "course_id": "linux-basics",
+  "lesson_global_order": 4,
+  "video_id": "KNdMOq3UCKg"
+ },
+ {
+  "course_id": "linux-basics",
+  "lesson_global_order": 5,
+  "video_id": "bjCn8m70ZJw"
+ },
+ {
+  "course_id": "linux-basics",
+  "lesson_global_order": 6,
+  "video_id": "2WgxBIell5w"
+ },
+ {
+  "course_id": "mobile-apps",
+  "lesson_global_order": 1,
+  "video_id": "Z2ZgGiAmaa4"
+ },
+ {
+  "course_id": "mobile-apps",
+  "lesson_global_order": 2,
+  "video_id": "v2oItFAPDu4"
+ },
+ {
+  "course_id": "mobile-apps",
+  "lesson_global_order": 3,
+  "video_id": "Pb0HSw8RWk0"
+ },
+ {
+  "course_id": "mobile-apps",
+  "lesson_global_order": 4,
+  "video_id": "THYHr3_e-Fo"
+ },
+ {
+  "course_id": "mobile-apps",
+  "lesson_global_order": 5,
+  "video_id": "6xH2pXPbYbs"
+ },
+ {
+  "course_id": "networking-basics",
+  "lesson_global_order": 1,
+  "video_id": "sPevWU0O7bI"
+ },
+ {
+  "course_id": "networking-basics",
+  "lesson_global_order": 2,
+  "video_id": "X2LF8rzWijk"
+ },
+ {
+  "course_id": "networking-basics",
+  "lesson_global_order": 3,
+  "video_id": "UcKMe0JKwyc"
+ },
+ {
+  "course_id": "networking-basics",
+  "lesson_global_order": 4,
+  "video_id": "Nnv36wG_iCI"
+ },
+ {
+  "course_id": "networking-basics",
+  "lesson_global_order": 5,
+  "video_id": "LCTZ1kJvC70"
+ },
+ {
+  "course_id": "networking-basics",
+  "lesson_global_order": 6,
+  "video_id": "3NW0bnQ7wPs"
+ },
+ {
+  "course_id": "networking-basics",
+  "lesson_global_order": 7,
+  "video_id": "hv_uYGrTDNU"
+ },
+ {
+  "course_id": "networking-basics",
+  "lesson_global_order": 8,
+  "video_id": "TJRIawUsqGk"
+ },
+ {
+  "course_id": "outlook-basics",
+  "lesson_global_order": 1,
+  "video_id": "dzy88gA9aHc"
+ },
+ {
+  "course_id": "outlook-basics",
+  "lesson_global_order": 2,
+  "video_id": "Mqey6ZNB9Sc"
+ },
+ {
+  "course_id": "outlook-basics",
+  "lesson_global_order": 3,
+  "video_id": "i89VEekiUIQ"
+ },
+ {
+  "course_id": "outlook-basics",
+  "lesson_global_order": 4,
+  "video_id": "VQr7FvfuM8Q"
+ },
+ {
+  "course_id": "outlook-basics",
+  "lesson_global_order": 5,
+  "video_id": "6jEZB1kmJqM"
+ },
+ {
+  "course_id": "outlook-basics",
+  "lesson_global_order": 6,
+  "video_id": "vkmQejcH3o0"
+ },
+ {
+  "course_id": "php-mysql-project",
+  "lesson_global_order": 1,
+  "video_id": "ggZ1VNPEojs"
+ },
+ {
+  "course_id": "php-mysql-project",
+  "lesson_global_order": 2,
+  "video_id": "ghgoRLYP-78"
+ },
+ {
+  "course_id": "php-mysql-project",
+  "lesson_global_order": 3,
+  "video_id": "GVJWV1e_hjA"
+ },
+ {
+  "course_id": "php-mysql-project",
+  "lesson_global_order": 4,
+  "video_id": "ctZ4r3OfD1Y"
+ },
+ {
+  "course_id": "php-mysql-project",
+  "lesson_global_order": 5,
+  "video_id": "-MbF7kwHitA"
+ },
+ {
+  "course_id": "powerpoint-basics",
+  "lesson_global_order": 1,
+  "video_id": "iNuag1dSqNw"
+ },
+ {
+  "course_id": "powerpoint-basics",
+  "lesson_global_order": 2,
+  "video_id": "Q0N4hg4LCx8"
+ },
+ {
+  "course_id": "powerpoint-basics",
+  "lesson_global_order": 3,
+  "video_id": "w7SP8Tv9WNE"
+ },
+ {
+  "course_id": "powerpoint-basics",
+  "lesson_global_order": 4,
+  "video_id": "kY0mCVGoHdo"
+ },
+ {
+  "course_id": "powerpoint-basics",
+  "lesson_global_order": 5,
+  "video_id": "Geky1cqxAyg"
+ },
+ {
+  "course_id": "powerpoint-basics",
+  "lesson_global_order": 6,
+  "video_id": "1wHh2P8E0Y4"
+ },
+ {
+  "course_id": "python-basics",
+  "lesson_global_order": 1,
+  "video_id": "-93P0Tlz7AY"
+ },
+ {
+  "course_id": "python-basics",
+  "lesson_global_order": 2,
+  "video_id": "gQxch0k9B0E"
+ },
+ {
+  "course_id": "python-basics",
+  "lesson_global_order": 3,
+  "video_id": "2EY1CCnByK4"
+ },
+ {
+  "course_id": "python-basics",
+  "lesson_global_order": 4,
+  "video_id": "aueaY_at0xg"
+ },
+ {
+  "course_id": "python-basics",
+  "lesson_global_order": 5,
+  "video_id": "Iczi2XD2Lus"
+ },
+ {
+  "course_id": "python-basics",
+  "lesson_global_order": 6,
+  "video_id": "lV-KqVqfzss"
+ },
+ {
+  "course_id": "python-basics",
+  "lesson_global_order": 7,
+  "video_id": "EpZH9JozUzA"
+ },
+ {
+  "course_id": "python-basics",
+  "lesson_global_order": 8,
+  "video_id": "b4AEoHvCD_A"
+ },
+ {
+  "course_id": "router-switch-setup",
+  "lesson_global_order": 1,
+  "video_id": "v3FrVTOknUc"
+ },
+ {
+  "course_id": "router-switch-setup",
+  "lesson_global_order": 2,
+  "video_id": "t3n56v3mKsk"
+ },
+ {
+  "course_id": "router-switch-setup",
+  "lesson_global_order": 3,
+  "video_id": "XIpRJCmVntE"
+ },
+ {
+  "course_id": "router-switch-setup",
+  "lesson_global_order": 4,
+  "video_id": "yX_1Yit53Lc"
+ },
+ {
+  "course_id": "router-switch-setup",
+  "lesson_global_order": 5,
+  "video_id": "q0xQsQ8sF-o"
+ },
+ {
+  "course_id": "router-switch-setup",
+  "lesson_global_order": 6,
+  "video_id": "RXVgr03ejW0"
+ },
+ {
+  "course_id": "sql-databases",
+  "lesson_global_order": 1,
+  "video_id": "EkGGsT2v1Z0"
+ },
+ {
+  "course_id": "sql-databases",
+  "lesson_global_order": 2,
+  "video_id": "HTtjSyoVtW4"
+ },
+ {
+  "course_id": "sql-databases",
+  "lesson_global_order": 3,
+  "video_id": "L3gd4gF_M8E"
+ },
+ {
+  "course_id": "sql-databases",
+  "lesson_global_order": 4,
+  "video_id": "4Z8rjQ_iuUg"
+ },
+ {
+  "course_id": "sql-databases",
+  "lesson_global_order": 5,
+  "video_id": "PSsxpu7H0Ps"
+ },
+ {
+  "course_id": "sql-databases",
+  "lesson_global_order": 6,
+  "video_id": "oKN2NZK-cag"
+ },
+ {
+  "course_id": "tcp-ip",
+  "lesson_global_order": 1,
+  "video_id": "MfNheIcKCmM"
+ },
+ {
+  "course_id": "tcp-ip",
+  "lesson_global_order": 2,
+  "video_id": "uQbr9d1C9sA"
+ },
+ {
+  "course_id": "tcp-ip",
+  "lesson_global_order": 3,
+  "video_id": "fiFBpFjfYyo"
+ },
+ {
+  "course_id": "tcp-ip",
+  "lesson_global_order": 4,
+  "video_id": "3NW0bnQ7wPs"
+ },
+ {
+  "course_id": "tcp-ip",
+  "lesson_global_order": 5,
+  "video_id": "pl_8vmWV9pw"
+ },
+ {
+  "course_id": "tcp-ip",
+  "lesson_global_order": 6,
+  "video_id": "Qxei1nQ0-SI"
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 1,
+  "video_id": "9c2_EW4zBno"
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 2,
+  "video_id": "P_P5WcwAtLU"
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 3,
+  "video_id": "uH5loDWAwmk"
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 4,
+  "video_id": "2f3MEkllP9Q"
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 5,
+  "video_id": "F9FAcVwSV4c"
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 6,
+  "video_id": "gw3bAMVc44U"
+ },
+ {
+  "course_id": "web-frontend",
+  "lesson_global_order": 7,
+  "video_id": "e4wfpMj15Yc"
+ },
+ {
+  "course_id": "word-basics",
+  "lesson_global_order": 1,
+  "video_id": "zfmu_GH_3sg"
+ },
+ {
+  "course_id": "word-basics",
+  "lesson_global_order": 2,
+  "video_id": "PQMh_SxbZNE"
+ },
+ {
+  "course_id": "word-basics",
+  "lesson_global_order": 3,
+  "video_id": "2T-j1CENXPE"
+ },
+ {
+  "course_id": "word-basics",
+  "lesson_global_order": 4,
+  "video_id": "28fx_9k2y90"
+ },
+ {
+  "course_id": "word-basics",
+  "lesson_global_order": 5,
+  "video_id": "p8OpJBUlR1Q"
+ },
+ {
+  "course_id": "word-basics",
+  "lesson_global_order": 6,
+  "video_id": "-AxtAorrct4"
+ }
+]

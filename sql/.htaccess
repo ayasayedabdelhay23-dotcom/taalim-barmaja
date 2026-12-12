@@ -1,0 +1,6 @@
+# منع الوصول للملفات دي من المتصفح (Apache 2.4)
+Require all denied
+
+# Apache 2.2
+Order allow,deny
+Deny from all

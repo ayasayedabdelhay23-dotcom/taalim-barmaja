@@ -1,0 +1,62 @@
+[
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 1,
+  "lesson_title": "ما هو الدعم الفني؟ مستوياته ومهام فني الدعم الفني",
+  "video_id": ""
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 2,
+  "lesson_title": "مهارات التواصل مع المستخدم وتوثيق تذكرة الدعم الفني",
+  "video_id": ""
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 3,
+  "lesson_title": "حسابات المستخدمين والصلاحيات وأدوات ويندوز الأساسية",
+  "video_id": ""
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 4,
+  "lesson_title": "استكشاف أعطال ويندوز الشائعة وتشخيصها",
+  "video_id": ""
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 5,
+  "lesson_title": "دعم الطابعات ومشكلات الشبكة الأساسية",
+  "video_id": ""
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 6,
+  "lesson_title": "أدوات الدعم الفني عن بُعد والتعامل الآمن مع أجهزة المستخدمين",
+  "video_id": ""
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 7,
+  "lesson_title": "الأمن الأساسي للمستخدم والنسخ الاحتياطي وحماية البيانات",
+  "video_id": ""
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 8,
+  "lesson_title": "إدارة تذاكر الدعم الفني والتصعيد ومتابعة الأعطال",
+  "video_id": ""
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 9,
+  "lesson_title": "الاستعداد لوظيفة الدعم الفني: المهارات والاختبارات والمقابلة والمشروع النهائي",
+  "video_id": ""
+ },
+ {
+  "course_id": "it-support",
+  "lesson_global_order": 10,
+  "lesson_title": "المشروع العملي النهائي: إدارة تذكرة دعم فني من الاستلام إلى التسليم",
+  "video_id": ""
+ }
+]

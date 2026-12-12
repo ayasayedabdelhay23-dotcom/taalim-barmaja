@@ -1,0 +1,74 @@
+[
+ {
+  "course_id": "git-github",
+  "lesson_global_order": 1,
+  "lesson_title": "ما هو التحكم في الإصدارات (Version Control)؟ ولماذا نستخدم Git وGitHub؟",
+  "video_id": ""
+ },
+ {
+  "course_id": "git-github",
+  "lesson_global_order": 2,
+  "lesson_title": "تثبيت Git وإعداد المستخدم وإنشاء أول مستودع وأول Commit",
+  "video_id": ""
+ },
+ {
+  "course_id": "git-github",
+  "lesson_global_order": 3,
+  "lesson_title": "تتبع التغييرات باستخدام git status وgit diff وgit log",
+  "video_id": ""
+ },
+ {
+  "course_id": "git-github",
+  "lesson_global_order": 4,
+  "lesson_title": "الفروع (Branches) والدمج (Merge) وحل التعارضات (Conflicts)",
+  "video_id": ""
+ },
+ {
+  "course_id": "git-github",
+  "lesson_global_order": 5,
+  "lesson_title": "GitHub والمستودعات البعيدة ورفع وسحب التغييرات",
+  "video_id": ""
+ },
+ {
+  "course_id": "git-github",
+  "lesson_global_order": 6,
+  "lesson_title": "طلبات الدمج وسير العمل الجماعي ومشروع تطبيقي متكامل باستخدام Git وGitHub",
+  "video_id": ""
+ },
+ {
+  "course_id": "sql-databases",
+  "lesson_global_order": 1,
+  "lesson_title": "مقدمة في قواعد البيانات العلائقية والجداول والمفاتيح",
+  "video_id": ""
+ },
+ {
+  "course_id": "sql-databases",
+  "lesson_global_order": 2,
+  "lesson_title": "تصميم الجداول والعلاقات بين قواعد البيانات",
+  "video_id": ""
+ },
+ {
+  "course_id": "sql-databases",
+  "lesson_global_order": 3,
+  "lesson_title": "استرجاع البيانات باستخدام SELECT وWHERE وORDER BY",
+  "video_id": ""
+ },
+ {
+  "course_id": "sql-databases",
+  "lesson_global_order": 4,
+  "lesson_title": "إضافة البيانات وتعديلها وحذفها باستخدام INSERT وUPDATE وDELETE",
+  "video_id": ""
+ },
+ {
+  "course_id": "sql-databases",
+  "lesson_global_order": 5,
+  "lesson_title": "الدوال التجميعية وGROUP BY وHAVING لإنشاء التقارير",
+  "video_id": ""
+ },
+ {
+  "course_id": "sql-databases",
+  "lesson_global_order": 6,
+  "lesson_title": "ربط الجداول باستخدام JOIN وتنفيذ مشروع قاعدة بيانات متكاملة",
+  "video_id": ""
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "course_id": "linux-basics",
+  "lesson_global_order": 1,
+  "lesson_title": "ما هو Linux وتوزيعاته وطرق تجربته واستخدام الطرفية",
+  "video_id": ""
+ },
+ {
+  "course_id": "linux-basics",
+  "lesson_global_order": 2,
+  "lesson_title": "نظام الملفات في Linux والتنقل وإنشاء الملفات والمجلدات ونسخها ونقلها وحذفها",
+  "video_id": ""
+ },
+ {
+  "course_id": "linux-basics",
+  "lesson_global_order": 3,
+  "lesson_title": "المستخدمون ومجموعات المستخدمين وصلاحيات الملفات باستخدام chmod وchown وsudo",
+  "video_id": ""
+ },
+ {
+  "course_id": "linux-basics",
+  "lesson_global_order": 4,
+  "lesson_title": "إدارة الحزم والبرامج وتحديث النظام باستخدام apt وdnf",
+  "video_id": ""
+ },
+ {
+  "course_id": "linux-basics",
+  "lesson_global_order": 5,
+  "lesson_title": "إدارة العمليات والخدمات ومراقبة النظام باستخدام ps وtop وsystemctl",
+  "video_id": ""
+ },
+ {
+  "course_id": "linux-basics",
+  "lesson_global_order": 6,
+  "lesson_title": "البحث ومعالجة النصوص والأنابيب وإعادة التوجيه ومشروع Bash للصيانة الدورية",
+  "video_id": ""
+ }
+]

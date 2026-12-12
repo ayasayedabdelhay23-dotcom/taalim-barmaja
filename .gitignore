@@ -1,0 +1,11 @@
+# بيانات الاتصال وقاعدة البيانات
+config.php
+*.sqlite
+*.sqlite3
+
+# ملفات مؤقتة
+.DS_Store
+Thumbs.db
+
+# مفتاح المساعد الذكي (بيتكتب من setup-ai.php)
+includes/ai-config.php

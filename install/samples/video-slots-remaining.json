@@ -1,0 +1,254 @@
+[
+ {
+  "course_id": "ai-applications",
+  "lesson_global_order": 1,
+  "lesson_title": "ما هو الذكاء الاصطناعي؟ والفرق بينه وبين تعلم الآلة والتعلم العميق",
+  "video_id": ""
+ },
+ {
+  "course_id": "ai-applications",
+  "lesson_global_order": 2,
+  "lesson_title": "أنواع تعلم الآلة والتطبيقات الواقعية",
+  "video_id": ""
+ },
+ {
+  "course_id": "ai-applications",
+  "lesson_global_order": 3,
+  "lesson_title": "فهم البيانات وتنظيفها واختيار الخصائص",
+  "video_id": ""
+ },
+ {
+  "course_id": "ai-applications",
+  "lesson_global_order": 4,
+  "lesson_title": "بناء أول نموذج تصنيف باستخدام Python وscikit-learn وتقييمه",
+  "video_id": ""
+ },
+ {
+  "course_id": "ai-applications",
+  "lesson_global_order": 5,
+  "lesson_title": "أخلاقيات الذكاء الاصطناعي والتحيز والخصوصية والاستخدام المسؤول",
+  "video_id": ""
+ },
+ {
+  "course_id": "ai-applications",
+  "lesson_global_order": 6,
+  "lesson_title": "مشروع عملي: بناء نموذج تنبؤ باستخدام بيانات حقيقية وتطبيق الذكاء الاصطناعي في العمل",
+  "video_id": ""
+ },
+ {
+  "course_id": "algorithmic-thinking",
+  "lesson_global_order": 1,
+  "lesson_title": "مفهوم الخوارزميات والتفكير خطوة بخطوة",
+  "video_id": ""
+ },
+ {
+  "course_id": "algorithmic-thinking",
+  "lesson_global_order": 2,
+  "lesson_title": "تحليل كفاءة الخوارزميات ومفهوم Big O",
+  "video_id": ""
+ },
+ {
+  "course_id": "algorithmic-thinking",
+  "lesson_global_order": 3,
+  "lesson_title": "البحث الخطي والبحث الثنائي",
+  "video_id": ""
+ },
+ {
+  "course_id": "algorithmic-thinking",
+  "lesson_global_order": 4,
+  "lesson_title": "خوارزميات الترتيب ومقارنة طرق الفرز",
+  "video_id": ""
+ },
+ {
+  "course_id": "algorithmic-thinking",
+  "lesson_global_order": 5,
+  "lesson_title": "هياكل البيانات الأساسية في Python",
+  "video_id": ""
+ },
+ {
+  "course_id": "algorithmic-thinking",
+  "lesson_global_order": 6,
+  "lesson_title": "مشروع تطبيقي: حل مجموعة مسائل باستخدام التفكير الخوارزمي",
+  "video_id": ""
+ },
+ {
+  "course_id": "desktop-app",
+  "lesson_global_order": 1,
+  "lesson_title": "ما تطبيقات سطح المكتب؟ واختيار التقنية وتجهيز بيئة العمل",
+  "video_id": ""
+ },
+ {
+  "course_id": "desktop-app",
+  "lesson_global_order": 2,
+  "lesson_title": "عناصر الواجهة والتخطيط: الأزرار وحقول الإدخال والقوائم",
+  "video_id": ""
+ },
+ {
+  "course_id": "desktop-app",
+  "lesson_global_order": 3,
+  "lesson_title": "الأحداث وربط الأزرار بالكود وإظهار النتائج",
+  "video_id": ""
+ },
+ {
+  "course_id": "desktop-app",
+  "lesson_global_order": 4,
+  "lesson_title": "تصميم واجهة تطبيق متكاملة وتنظيم الملفات والدوال",
+  "video_id": ""
+ },
+ {
+  "course_id": "desktop-app",
+  "lesson_global_order": 5,
+  "lesson_title": "حفظ البيانات باستخدام الملفات وقاعدة بيانات SQLite",
+  "video_id": ""
+ },
+ {
+  "course_id": "desktop-app",
+  "lesson_global_order": 6,
+  "lesson_title": "مشروع مدير مهام كامل وتحويل التطبيق إلى ملف تنفيذي",
+  "video_id": ""
+ },
+ {
+  "course_id": "embedded-systems",
+  "lesson_global_order": 1,
+  "lesson_title": "ما الأنظمة المدمجة؟ وما المتحكم الدقيق؟",
+  "video_id": ""
+ },
+ {
+  "course_id": "embedded-systems",
+  "lesson_global_order": 2,
+  "lesson_title": "تجهيز بيئة Arduino وكتابة أول برنامج",
+  "video_id": ""
+ },
+ {
+  "course_id": "embedded-systems",
+  "lesson_global_order": 3,
+  "lesson_title": "التعامل مع المدخلات: الأزرار والحساسات",
+  "video_id": ""
+ },
+ {
+  "course_id": "embedded-systems",
+  "lesson_global_order": 4,
+  "lesson_title": "المخرجات الرقمية والتناظرية والتحكم في المحركات",
+  "video_id": ""
+ },
+ {
+  "course_id": "embedded-systems",
+  "lesson_global_order": 5,
+  "lesson_title": "الاتصال التسلسلي والحساسات الرقمية",
+  "video_id": ""
+ },
+ {
+  "course_id": "embedded-systems",
+  "lesson_global_order": 6,
+  "lesson_title": "المشروع النهائي: بناء نظام إنذار إلكتروني باستخدام Arduino",
+  "video_id": ""
+ },
+ {
+  "course_id": "fullstack-form-to-db",
+  "lesson_global_order": 1,
+  "lesson_title": "فهم العلاقة بين الواجهة الأمامية والخلفية وبروتوكول HTTP",
+  "video_id": ""
+ },
+ {
+  "course_id": "fullstack-form-to-db",
+  "lesson_global_order": 2,
+  "lesson_title": "تصميم واجهة برمجية بسيطة واستدعاؤها باستخدام JavaScript",
+  "video_id": ""
+ },
+ {
+  "course_id": "fullstack-form-to-db",
+  "lesson_global_order": 3,
+  "lesson_title": "إنشاء نقطة نهاية PHP تستقبل JSON وتعيد استجابة منظمة",
+  "video_id": ""
+ },
+ {
+  "course_id": "fullstack-form-to-db",
+  "lesson_global_order": 4,
+  "lesson_title": "ربط PHP بقاعدة بيانات MySQL وعرض البيانات داخل الصفحة",
+  "video_id": ""
+ },
+ {
+  "course_id": "fullstack-form-to-db",
+  "lesson_global_order": 5,
+  "lesson_title": "إضافة المهام وتعديلها وحذفها من الواجهة باستخدام PHP وJavaScript",
+  "video_id": ""
+ },
+ {
+  "course_id": "fullstack-form-to-db",
+  "lesson_global_order": 6,
+  "lesson_title": "مشروع تطبيقي كامل: بناء قائمة مهام من الواجهة إلى قاعدة البيانات مع الحماية",
+  "video_id": ""
+ },
+ {
+  "course_id": "mobile-apps",
+  "lesson_global_order": 1,
+  "lesson_title": "مقدمة في تطوير تطبيقات الموبايل والبدء باستخدام Flutter وDart",
+  "video_id": ""
+ },
+ {
+  "course_id": "mobile-apps",
+  "lesson_global_order": 2,
+  "lesson_title": "تجهيز بيئة Flutter وبناء واجهة المستخدم الأولى باستخدام Widgets",
+  "video_id": ""
+ },
+ {
+  "course_id": "mobile-apps",
+  "lesson_global_order": 3,
+  "lesson_title": "تصميم الواجهات والتنقل بين الشاشات باستخدام Flutter",
+  "video_id": ""
+ },
+ {
+  "course_id": "mobile-apps",
+  "lesson_global_order": 4,
+  "lesson_title": "إدارة الحالة وإدخال البيانات والتعامل مع أحداث المستخدم",
+  "video_id": ""
+ },
+ {
+  "course_id": "mobile-apps",
+  "lesson_global_order": 5,
+  "lesson_title": "تخزين البيانات محليًا والاتصال بواجهات API",
+  "video_id": ""
+ },
+ {
+  "course_id": "mobile-apps",
+  "lesson_global_order": 6,
+  "lesson_title": "مشروع تطبيقي متكامل: بناء تطبيق مهام وتجهيز نسخة APK",
+  "video_id": ""
+ },
+ {
+  "course_id": "php-mysql-project",
+  "lesson_global_order": 1,
+  "lesson_title": "كيف يعمل PHP وتجهيز XAMPP وإنشاء أول صفحة ويب",
+  "video_id": ""
+ },
+ {
+  "course_id": "php-mysql-project",
+  "lesson_global_order": 2,
+  "lesson_title": "المتغيرات والشروط والحلقات في PHP",
+  "video_id": ""
+ },
+ {
+  "course_id": "php-mysql-project",
+  "lesson_global_order": 3,
+  "lesson_title": "النماذج Forms واستقبال البيانات والتحقق منها",
+  "video_id": ""
+ },
+ {
+  "course_id": "php-mysql-project",
+  "lesson_global_order": 4,
+  "lesson_title": "الاتصال بقاعدة بيانات MySQL باستخدام PDO وPrepared Statements",
+  "video_id": ""
+ },
+ {
+  "course_id": "php-mysql-project",
+  "lesson_global_order": 5,
+  "lesson_title": "الجلسات Sessions وتسجيل الدخول وحماية كلمات المرور",
+  "video_id": ""
+ },
+ {
+  "course_id": "php-mysql-project",
+  "lesson_global_order": 6,
+  "lesson_title": "المشروع النهائي: تطبيق إدارة الطلاب باستخدام CRUD",
+  "video_id": ""
+ }
+]
