@@ -7,7 +7,7 @@ $lesson_id = isset($_GET['lesson_id']) ? (int) $_GET['lesson_id'] : 0;
 $lesson    = $lesson_id ? get_lesson($lesson_id, false) : null;
 
 if (!$lesson) {
-    set_flash('error', 'اختاري درس الأول.');
+    set_flash('error', 'اختار درس الأول.');
     redirect('lessons.php');
 }
 
@@ -21,7 +21,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['save_code_exercise'])
     $position = (int) ($_POST['position'] ?? 1);
 
     if ($prompt === '' || $expected === '') {
-        set_flash('error', 'اكتبي نص التمرين والنتيجة المتوقعة.');
+        set_flash('error', 'اكتب نص التمرين والنتيجة المتوقعة.');
         redirect('code-exercises.php?lesson_id=' . $lesson_id);
     }
 

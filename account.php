@@ -23,7 +23,7 @@ require __DIR__ . '/includes/header.php';
                 <h1>أهلاً <?php echo e($user['name']); ?> 👋</h1>
                 <p>كورساتك وتقدّمك ونتائج تمارينك في مكان واحد.</p>
             </div>
-            <a class="btn btn--accent" href="courses.php">تصفّحي الكورسات</a>
+            <a class="btn btn--accent" href="courses.php">تصفّح الكورسات</a>
         </div>
 
         <div class="account-grid">
@@ -38,7 +38,7 @@ require __DIR__ . '/includes/header.php';
             <div class="account-card">
                 <h2>ملخّص</h2>
                 <p class="big"><?php echo count($courses); ?> كورس</p>
-                <p class="muted">مسجّلة فيهم</p>
+                <p class="muted">تم التسجيل فيها</p>
                 <p class="big" style="margin-top:14px;"><?php echo count($results); ?> تمرين</p>
                 <p class="muted">آخر 10 نتايج</p>
                 <?php if ($certs) { ?>
@@ -50,7 +50,7 @@ require __DIR__ . '/includes/header.php';
         <div class="panel" style="margin-top: 24px;">
             <div class="panel__head"><h2>كورساتي</h2><span class="muted"><?php echo count($courses); ?> كورس</span></div>
             <?php if (!$courses) { ?>
-                <div style="padding: 24px 22px;"><p class="muted" style="margin:0;">لسه مسجلتيش في أي كورس. <a href="courses.php">شوفي الكورسات المتاحة</a>.</p></div>
+                <div style="padding: 24px 22px;"><p class="muted" style="margin:0;">لسه مسجلتش في أي كورس. <a href="courses.php">شوف الكورسات المتاحة</a>.</p></div>
             <?php } else { ?>
                 <table class="table">
                     <thead><tr><th>الكورس</th><th class="table__hide-sm">المستوى</th><th>التقدّم</th><th>الحالة</th></tr></thead>
@@ -77,7 +77,7 @@ require __DIR__ . '/includes/header.php';
         <div class="panel">
             <div class="panel__head"><h2>نتائج التمارين</h2><span class="muted">آخر 10</span></div>
             <?php if (!$results) { ?>
-                <div style="padding: 24px 22px;"><p class="muted" style="margin:0;">لسه ماحلّيتيش أي تمرين.</p></div>
+                <div style="padding: 24px 22px;"><p class="muted" style="margin:0;">لسه ماحلّتش أي تمرين.</p></div>
             <?php } else { ?>
                 <table class="table">
                     <thead><tr><th>الدرس</th><th class="table__hide-sm">الكورس</th><th>الدرجة</th><th class="table__hide-sm">التاريخ</th></tr></thead>

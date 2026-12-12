@@ -23,13 +23,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $errors[] = 'مش قادرين نستقبل الرسالة.';
     }
     if (!preg_match('/^[\p{L}\s]{2,80}$/u', $name)) {
-        $errors[] = 'اكتبي اسمك (حروف بس).';
+        $errors[] = 'اكتب اسمك (حروف بس).';
     }
     if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
         $errors[] = 'الإيميل مش صحيح.';
     }
     if (strlen($subject) < 3) {
-        $errors[] = 'اكتبي موضوع الرسالة.';
+        $errors[] = 'اكتب موضوع الرسالة.';
     }
     if (strlen($message) < 10) {
         $errors[] = 'الرسالة قصيرة جدًا.';
@@ -49,7 +49,7 @@ require __DIR__ . '/includes/header.php';
 <div class="container auth-wrap">
     <div class="auth-card">
         <h1>اتصل بنا</h1>
-        <p class="muted">عندك سؤال أو اقتراح؟ اكتبيه وهنرد عليك.</p>
+        <p class="muted">عندك سؤال أو اقتراح؟ اكتبه وهنرد عليك.</p>
 
         <?php if ($errors) { ?>
             <div class="form-errors"><ul>

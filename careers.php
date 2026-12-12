@@ -23,7 +23,7 @@ require __DIR__ . '/includes/header.php';
             <?php } ?>
         </div>
         <div class="cta" style="margin-top: 36px;">
-            <div><h2>ابدأي من مجال</h2><p>كل مسار مبني على مجالات موجودة في الكتالوج.</p></div>
+            <div><h2>ابدأ من مجال</h2><p>كل مسار مبني على مجالات موجودة في الكتالوج.</p></div>
             <a class="btn btn--accent" href="fields.php">كل المجالات</a>
         </div>
     </div>

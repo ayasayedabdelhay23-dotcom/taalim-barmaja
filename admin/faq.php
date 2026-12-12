@@ -13,7 +13,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($counts) {
             set_flash('success', 'تم إعادة بناء فهرس المساعد: ' . array_sum($counts) . ' مستند.');
         } else {
-            set_flash('error', 'فشلت إعادة بناء الفهرس. راجعي لوج السيرفر.');
+            set_flash('error', 'فشلت إعادة بناء الفهرس. راجع لوج السيرفر.');
         }
         redirect('faq.php');
     }

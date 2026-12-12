@@ -26,7 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     // التحقق من المدخلات
     if (!preg_match('/^[\p{L}\s]{3,60}$/u', $name)) {
-        $errors['name'] = 'اكتبي اسمك (حروف بس، 3 حروف على الأقل).';
+        $errors['name'] = 'اكتب اسمك (حروف بس، 3 حروف على الأقل).';
     }
     if (!preg_match('/^[a-zA-Z0-9_]{3,30}$/', $username)) {
         $errors['username'] = 'اسم المستخدم 3 لـ 30 حرف إنجليزي أو رقم أو _ بدون مسافات.';
@@ -45,7 +45,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $stmt = db()->prepare('SELECT id FROM users WHERE email = ?');
         $stmt->execute(array($email));
         if ($stmt->fetch()) {
-            $errors['email'] = 'الإيميل ده متسجّل قبل كده. جرّبي تسجّلي دخول.';
+            $errors['email'] = 'الإيميل ده متسجّل قبل كده. جرّب تسجّل دخول.';
         }
     }
 
@@ -53,7 +53,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $stmt = db()->prepare('SELECT id FROM users WHERE username = ?');
         $stmt->execute(array($username));
         if ($stmt->fetch()) {
-            $errors['username'] = 'اسم المستخدم ده محجوز، جرّبي اسم تاني.';
+            $errors['username'] = 'اسم المستخدم ده محجوز، جرّب اسم تاني.';
         }
     }
 
@@ -71,7 +71,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         ));
 
         $_SESSION['user_id'] = (int) db()->lastInsertId();
-        set_flash('success', 'أهلاً ' . $name . '! حسابك جاهز، ابدأي من أول درس.');
+        set_flash('success', 'أهلاً ' . $name . '! حسابك جاهز، ابدأ من أول درس.');
         redirect('account.php');
     }
 }
@@ -140,16 +140,16 @@ require __DIR__ . '/includes/header.php';
             <button class="btn btn--primary btn--block" type="submit">إنشاء الحساب</button>
         </form>
 
-        <p class="auth-foot">عندك حساب بالفعل؟ <a href="login.php">سجّلي دخول</a></p>
+        <p class="auth-foot">عندك حساب بالفعل؟ <a href="login.php">سجّل دخول</a></p>
     </div>
 
     <div class="auth-side">
         <h2>حسابك بيخليك تكمّل من مكانك.</h2>
-        <p>بدون حساب تقدر تقرا أي درس، بس أول ما تعملي حساب بنحفظ لك الدروس اللي خلّصتيها.</p>
+        <p>بدون حساب تقدر تقرا أي درس، بس أول ما تعمل حساب بنحفظ لك الدروس اللي خلّصتها.</p>
         <ul class="auth-list">
             <li>تقدّمك في الكورس محفوظ في قاعدة البيانات</li>
-            <li>علامة «تم» على كل درس خلّصتيه</li>
-            <li>ترجعي في أي وقت وتكمّلي من نفس الدرس</li>
+            <li>علامة «تم» على كل درس خلّصته</li>
+            <li>ترجع في أي وقت وتكمّل من نفس الدرس</li>
         </ul>
     </div>
 </div>

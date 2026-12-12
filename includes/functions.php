@@ -54,7 +54,7 @@ function is_admin()
 function require_login($login_url = 'login.php')
 {
     if (!is_logged_in()) {
-        set_flash('error', 'لازم تسجّلي دخول الأول عشان تكمّلي.');
+        set_flash('error', 'لازم تسجّل دخول الأول عشان تكمّل.');
         redirect($login_url);
     }
 }
@@ -100,7 +100,7 @@ function csrf_check()
     $sent = isset($_POST['csrf']) ? $_POST['csrf'] : '';
     if (!hash_equals(csrf_token(), $sent)) {
         http_response_code(400);
-        die('الطلب مش صالح. راجعي الصفحة وحاولي تاني.');
+        die('الطلب مش صالح. راجع الصفحة وحاول تاني.');
     }
 }
 

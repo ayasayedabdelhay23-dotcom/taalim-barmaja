@@ -18,8 +18,8 @@ require __DIR__ . '/includes/header.php';
     <div class="container">
         <div class="section__head">
             <div>
-                <h2><?php echo $q !== '' ? 'نتايج البحث' : 'ابحثي في الكتالوج'; ?></h2>
-                <p><?php echo $q !== '' ? 'عن «' . e($q) . '»: ' . $total . ' نتيجة.' : 'اكتبي مجال، لغة، أو اسم درس.'; ?></p>
+                <h2><?php echo $q !== '' ? 'نتايج البحث' : 'ابحث في الكتالوج'; ?></h2>
+                <p><?php echo $q !== '' ? 'عن «' . e($q) . '»: ' . $total . ' نتيجة.' : 'اكتب مجال، لغة، أو اسم درس.'; ?></p>
             </div>
         </div>
 
@@ -29,7 +29,7 @@ require __DIR__ . '/includes/header.php';
         </form>
 
         <?php if ($q !== '' && !$total) { ?>
-            <div class="empty"><h3>مفيش نتايج</h3><p>جرّبي كلمة أقصر أو مختلفة.</p><a class="btn btn--ghost btn--sm" href="fields.php">كل المجالات</a></div>
+            <div class="empty"><h3>مفيش نتايج</h3><p>جرّب كلمة أقصر أو مختلفة.</p><a class="btn btn--ghost btn--sm" href="fields.php">كل المجالات</a></div>
         <?php } ?>
 
         <?php if ($results['fields']) { ?>

@@ -70,12 +70,12 @@ document.querySelectorAll('[data-ai-chat]').forEach(function (root) {
                 if (res.ok) {
                     addMessage(res.answer, 'bot', res.sources, res.sources_label);
                 } else {
-                    addMessage(res.message || 'حصلت مشكلة مؤقتة. جرّبي تاني.', 'bot ai-msg--error', res.sources, res.sources_label);
+                    addMessage(res.message || 'حصلت مشكلة مؤقتة. جرّب تاني.', 'bot ai-msg--error', res.sources, res.sources_label);
                 }
             })
             .catch(function () {
                 pending.remove();
-                addMessage('مش قادر أوصل للسيرفر. اتأكدي من الاتصال وجرّبي تاني.', 'bot ai-msg--error');
+                addMessage('مش قادر أوصل للسيرفر. اتأكد من الاتصال وجرّب تاني.', 'bot ai-msg--error');
             });
     });
 });

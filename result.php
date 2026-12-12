@@ -36,15 +36,15 @@ require __DIR__ . '/includes/header.php';
             <p class="big"><?php echo (int) $result['score']; ?> / <?php echo (int) $result['total']; ?></p>
             <div class="progress-bar"><span style="width: <?php echo $percent; ?>%"></span></div>
             <p class="muted"><?php echo $percent; ?>%</p>
-            <p><?php if ($passed) { ?><span class="badge badge--done">ناجحة ✓</span><?php } else { ?><span class="status-pill status-pill--off">محتاجة تعيدي</span><?php } ?></p>
+            <p><?php if ($passed) { ?><span class="badge badge--done">ناجح ✓</span><?php } else { ?><span class="status-pill status-pill--off">التمرين محتاج إعادة</span><?php } ?></p>
         </div>
         <div class="account-card">
             <h2>الخطوة اللي بعدها</h2>
             <?php if ($cert) { ?>
-                <p>مبروك! خلّصتي الكورس كله، وشهادتك جاهزة.</p>
+                <p>مبروك! خلّصت الكورس كله، وشهادتك جاهزة.</p>
                 <a class="btn btn--accent btn--sm" href="certificate.php?code=<?php echo e($cert['code']); ?>">شوف الشهادة</a>
             <?php } else { ?>
-                <p>كمّلي الدروس الباقية وحلّي تمارينها، وأول ما تخلّصي الكورس شهادتك بتتولد تلقائيًا.</p>
+                <p>كمّل الدروس الباقية وحل تمارينها، وأول ما تخلّص الكورس شهادتك بتتولد تلقائيًا.</p>
             <?php } ?>
             <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;">
                 <a class="btn btn--ghost btn--sm" href="lesson.php?id=<?php echo (int) $result['lesson_id']; ?>">رجوع للدرس</a>

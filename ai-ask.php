@@ -23,7 +23,7 @@ function ai_json($data, $code = 200)
 }
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    ai_json(array('ok' => false, 'message' => 'استخدمي POST بس.'), 405);
+    ai_json(array('ok' => false, 'message' => 'استخدم POST بس.'), 405);
 }
 
 csrf_check();
@@ -34,7 +34,7 @@ $userId    = $user ? (int) $user['id'] : 0;
 $question  = isset($_POST['question']) ? trim((string) $_POST['question']) : '';
 
 if ($question === '' || preg_match_all('/./u', $question) < 3) {
-    ai_json(array('ok' => false, 'message' => 'اكتبي سؤال أوضح شوية.'));
+    ai_json(array('ok' => false, 'message' => 'اكتب سؤال أوضح شوية.'));
 }
 if (preg_match_all('/./u', $question) > 500) {
     $question = implode('', array_slice(preg_split('//u', $question, -1, PREG_SPLIT_NO_EMPTY), 0, 500));
@@ -119,7 +119,7 @@ if (count($asked) >= 8) {
     ai_log($sessionId, $userId, $question, $notCovered, $sources, 'rate_limited');
     ai_json(array(
         'ok'            => true,
-        'answer'        => "وصلتي لحد الأسئلة المسموح بيها في الوقت الحالي. هجاوبك من المحتوى اللي عندي:\n\n" . $notCovered,
+        'answer'        => "وصلت لحد الأسئلة المسموح بيها في الوقت الحالي. هجاوبك من المحتوى اللي عندي:\n\n" . $notCovered,
         'sources'       => $sources,
         'sources_label' => 'المصادر:',
         'layer'         => 'rate_limited',

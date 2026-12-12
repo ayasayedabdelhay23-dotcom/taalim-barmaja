@@ -10,7 +10,7 @@ if (!$field) {
     http_response_code(404);
     $base = ''; $active = 'fields'; $page_title = 'المجال مش موجود';
     require __DIR__ . '/includes/header.php';
-    echo '<section class="section"><div class="container"><div class="empty"><h3>المجال ده مش موجود</h3><p>شوفي كل المجالات من صفحة المجالات.</p><a class="btn btn--primary btn--sm" href="fields.php">كل المجالات</a></div></div></section>';
+    echo '<section class="section"><div class="container"><div class="empty"><h3>المجال ده مش موجود</h3><p>شوف كل المجالات من صفحة المجالات.</p><a class="btn btn--primary btn--sm" href="fields.php">كل المجالات</a></div></div></section>';
     require __DIR__ . '/includes/footer.php';
     exit;
 }
@@ -35,7 +35,7 @@ require __DIR__ . '/includes/header.php';
             <span class="badge"><?php echo e($field['icon']); ?></span>
             <span><?php echo count($courses); ?> كورس</span>
             <span><?php echo $total; ?> درس</span>
-            <?php if ($user && $done) { ?><span class="badge badge--done">خلّصتي <?php echo $done; ?> من <?php echo $total; ?></span><?php } ?>
+            <?php if ($user && $done) { ?><span class="badge badge--done">خلّصت <?php echo $done; ?> من <?php echo $total; ?></span><?php } ?>
         </div>
         <p class="hero__lead" style="margin-top: 14px;"><?php echo e($field['description']); ?></p>
     </div>

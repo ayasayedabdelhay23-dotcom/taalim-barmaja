@@ -492,7 +492,7 @@ function ai_test_key($key, $model = null)
     $status   = (int) $response['status'];
 
     if ($body === false) {
-        return array('ok' => false, 'message' => 'مش قادر أتصل بـ Google من السيرفر: ' . $response['error'] . '. اتأكدي إن الاتصال بالإنترنت مفتوح على المستضافة.');
+        return array('ok' => false, 'message' => 'مش قادر أتصل بـ Google من السيرفر: ' . $response['error'] . '. اتأكد إن الاتصال بالإنترنت مفتوح على المستضافة.');
     }
 
     $data = json_decode($body, true);
@@ -505,19 +505,19 @@ function ai_test_key($key, $model = null)
         $reason = isset($data['error']['message']) ? (string) $data['error']['message'] : '';
         $lower  = strtolower($reason);
         if (strpos($lower, 'api key not valid') !== false || strpos($lower, 'api_key_invalid') !== false || strpos($lower, 'invalid api key') !== false) {
-            return array('ok' => false, 'message' => 'جوجل رفضت المفتاح: المفتاح غلط أو اتشال أو لسه ما اتفعّلش. اعملي مفتاح جديد من Google AI Studio.');
+            return array('ok' => false, 'message' => 'جوجل رفضت المفتاح: المفتاح غلط أو اتشال أو لسه ما اتفعّلش. اعمل مفتاح جديد من Google AI Studio.');
         }
         if (strpos($lower, 'not found') !== false || strpos($lower, 'is not supported') !== false) {
-            return array('ok' => false, 'message' => 'المفتاح شكله سليم بس الموديل «' . $model . '» مش متاح للحساب ده. جرّبي موديل تاني في includes/ai-config.php.');
+            return array('ok' => false, 'message' => 'المفتاح شكله سليم بس الموديل «' . $model . '» مش متاح للحساب ده. جرّب موديل تاني في includes/ai-config.php.');
         }
         return array('ok' => false, 'message' => 'جوجل رجّعت رفض (HTTP ' . $status . '): ' . $reason);
     }
 
     if ($status === 429) {
-        return array('ok' => false, 'message' => 'المفتاح شغال بس تعدّينا حد الاستخدام المجاني دلوقتي (HTTP 429). استني دقيقة وجرّبي تاني.');
+        return array('ok' => false, 'message' => 'المفتاح شغال بس تعدّينا حد الاستخدام المجاني دلوقتي (HTTP 429). استنى دقيقة وجرّب تاني.');
     }
 
-    return array('ok' => false, 'message' => 'رد غير متوقع من جوجل (HTTP ' . $status . '). راجعي المفتاح أو جرّبي بعد شوية.');
+    return array('ok' => false, 'message' => 'رد غير متوقع من جوجل (HTTP ' . $status . '). راجع المفتاح أو جرّب بعد شوية.');
 }
 
 /**
@@ -590,15 +590,15 @@ function ai_error_message($error)
         return 'المساعد الذكي مش متظبط على السيرفر لسه: مفتاح Gemini مش موجود في includes/ai-config.php. المستضافة لازم تضيف المفتاح عشان الشات يشتغل.';
     }
     if ($error === 'network') {
-        return 'مش قادر أوصل لخدمة الذكاء الاصطناعي دلوقتي. جرّبي تاني بعد شوية.';
+        return 'مش قادر أوصل لخدمة الذكاء الاصطناعي دلوقتي. جرّب تاني بعد شوية.';
     }
     if ($error === 'rate_limited') {
-        return 'بترسلي أسئلة كتير بسرعة. استني شوية وجرّبي تاني.';
+        return 'بترسل أسئلة كتير بسرعة. استنى شوية وجرّب تاني.';
     }
     if ($error === 'empty') {
-        return 'الموديل رجّع رد فاضي. جرّبي تعيدي صياغة السؤال.';
+        return 'الموديل رجّع رد فاضي. جرّب تعيد صياغة السؤال.';
     }
-    return 'حصلت مشكلة مؤقتة في المساعد الذكي. جرّبي تاني بعد شوية.';
+    return 'حصلت مشكلة مؤقتة في المساعد الذكي. جرّب تاني بعد شوية.';
 }
 
 
@@ -803,9 +803,9 @@ function ai_not_covered_message($lessons)
         foreach (array_slice($lessons, 0, 2) as $lesson) {
             $titles[] = '«' . $lesson['title'] . '»';
         }
-        $message .= "\n\nأقرب حاجة موجودة في الموقع: " . implode(' و', $titles) . '. جرّبي تسألي عن موضوع من الدروس دي.';
+        $message .= "\n\nأقرب حاجة موجودة في الموقع: " . implode(' و', $titles) . '. جرّب تسأل عن موضوع من الدروس دي.';
     } else {
-        $message .= "\n\nجرّبي تسألي عن موضوع من مواضيع الكورسات: أساسيات البرمجة، Excel، إدخال البيانات، أو الشبكات.";
+        $message .= "\n\nجرّب تسأل عن موضوع من مواضيع الكورسات: أساسيات البرمجة، Excel، إدخال البيانات، أو الشبكات.";
     }
     return $message;
 }

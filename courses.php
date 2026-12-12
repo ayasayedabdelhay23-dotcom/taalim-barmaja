@@ -25,12 +25,12 @@ require __DIR__ . '/includes/header.php';
         <div class="section__head">
             <div>
                 <h2>الكورسات المتاحة</h2>
-                <p>اختاري الكورس اللي يناسب مستواك، والتحقي بيه وابدأي من أول درس.</p>
+                <p>اختار الكورس اللي يناسب مستواك، والتحق بيه وابدأ من أول درس.</p>
             </div>
         </div>
         <div class="toolbar">
             <form class="search-form" method="get" action="courses.php">
-                <input type="search" name="q" value="<?php echo e($q); ?>" placeholder="دوّري على كورس… مثلًا: بايثون" aria-label="بحث في الكورسات">
+                <input type="search" name="q" value="<?php echo e($q); ?>" placeholder="دوّر على كورس… مثلًا: بايثون" aria-label="بحث في الكورسات">
                 <button class="btn btn--primary btn--sm" type="submit">بحث</button>
             </form>
             <div class="chips">
@@ -41,7 +41,7 @@ require __DIR__ . '/includes/header.php';
             </div>
         </div>
         <?php if (!$courses) { ?>
-            <div class="empty"><h3>مفيش كورسات بالوصف ده</h3><p>جرّبي كلمة تانية أو شوفي كل الكورسات.</p><a class="btn btn--ghost btn--sm" href="courses.php">عرض كل الكورسات</a></div>
+            <div class="empty"><h3>مفيش كورسات بالوصف ده</h3><p>جرّب كلمة تانية أو شوف كل الكورسات.</p><a class="btn btn--ghost btn--sm" href="courses.php">عرض كل الكورسات</a></div>
         <?php } else { ?>
             <div class="courses-grid">
                 <?php foreach ($courses as $course) { ?>
@@ -57,7 +57,7 @@ require __DIR__ . '/includes/header.php';
                             <div class="progress-bar"><span style="width: <?php echo (int) $progress['percent']; ?>%"></span></div>
                             <div class="course-card__meta">
                                 <span><?php echo (int) $progress['done']; ?> من <?php echo (int) $progress['total']; ?> درس</span>
-                                <a class="lesson-card__go" href="course.php?id=<?php echo (int) $course['id']; ?>">كمّلي</a>
+                                <a class="lesson-card__go" href="course.php?id=<?php echo (int) $course['id']; ?>">كمّل</a>
                             </div>
                         <?php } else { ?>
                             <div class="course-card__meta">

@@ -6,9 +6,7 @@ require_once __DIR__ . '/includes/bootstrap.php';
 
 $courses    = get_courses();
 $total      = count($courses);
-$all_lessons = get_lessons();
-$lessons_total = count($all_lessons);
-$first      = $lessons_total ? $all_lessons[0] : null;
+$lessons_total = array_sum(array_column($courses, 'lessons_count'));
 $featured   = array_slice($courses, 0, 2);
 $user       = current_user();
 $done_ids   = completed_lesson_ids($user ? $user['id'] : null);
@@ -22,17 +20,12 @@ require __DIR__ . '/includes/header.php';
 <section class="hero">
     <div class="container hero__grid">
         <div class="hero__content">
-            <span class="hero__badge"><span class="dot"></span> كورس بايثون كامل · مجاناً 100%</span>
-            <h1 class="hero__title">اتعلّم البرمجة من الصفر، <em>سطر بسطر</em></h1>
-            <p class="hero__lead">
-                دروس بايثون بالعربي، بأسلوب بسيط ومن غير تعقيد. من أول ما تعرف إيه هي البرمجة،
-                لحد ما تبني أول مشروع كامل بإيدك.
-            </p>
+            <span class="hero__badge"><span class="dot" aria-hidden="true"></span> <?php echo (int) $total; ?> كورس مجاني في مجالات مختلفة</span>
+            <h1 class="hero__title">اتعلّم البرمجة <em>من الصفر</em></h1>
+            <p class="hero__lead">دروس بالعربي ومجانًا، من أساسيات البرمجة وتطوير التطبيقات لحد قواعد البيانات والشبكات والذكاء الاصطناعي. وفيه كمان كورسات أوفيس ودعم فني.</p>
             <div class="hero__actions">
-                <?php if ($first) { ?>
-                    <a class="btn btn--accent" href="lesson.php?id=<?php echo (int) $first['id']; ?>">ابدأ من الدرس الأول</a>
-                <?php } ?>
-                <a class="btn btn--ghost" href="courses.php">شوف الكورسات</a>
+                <a class="btn btn--accent" href="fields.php">ابدأ التعلّم</a>
+                <a class="btn btn--ghost" href="courses.php">شوف كل الكورسات</a>
             </div>
             <div class="hero__stats">
                 <div class="stat">
@@ -40,36 +33,23 @@ require __DIR__ . '/includes/header.php';
                     <span class="stat__label">كورس متاح</span>
                 </div>
                 <div class="stat">
-                    <span class="stat__num">من الصفر</span>
-                    <span class="stat__label">مش محتاج خبرة</span>
-                </div>
-                <div class="stat">
-                    <span class="stat__num">بايثون</span>
-                    <span class="stat__label">لغة الكورس</span>
+                    <span class="stat__num"><?php echo (int) $lessons_total; ?></span>
+                    <span class="stat__label">درس بالعربي</span>
                 </div>
                 <div class="stat">
                     <span class="stat__num">مجاناً</span>
-                    <span class="stat__label">التكلفة</span>
+                    <span class="stat__label">كل الكورسات</span>
                 </div>
             </div>
         </div>
 
-        <div class="hero__visual" aria-hidden="true">
-            <div class="code-card">
-                <div class="code-card__bar">
-                    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                    <span class="code-card__file">first_program.py</span>
-                </div>
-<pre><span class="tok-cm"># أول برنامج بايثون</span>
-name = <span class="tok-str">"Coder"</span>
-age = <span class="tok-num">18</span>
-
-<span class="tok-fn">print</span>(<span class="tok-str">"Hello"</span>, name)
-
-<span class="tok-kw">if</span> age &gt;= <span class="tok-num">18</span>:
-    <span class="tok-fn">print</span>(<span class="tok-str">"Let's learn Python!"</span>)</pre>
-                <div class="code-card__out"><b>›</b> Hello Coder<br><b>›</b> Let's learn Python!</div>
-            </div>
+        <div class="hero__visual" style="background:var(--code-bg);color:#fff;padding:clamp(18px,3vw,34px);border-radius:var(--radius-lg);box-shadow:0 30px 60px -36px rgba(13,27,42,.6)">
+            <h2 style="font-size:clamp(21px,2.2vw,29px);color:inherit;margin:0 0 16px">اختار المجال اللي يهمّك</h2>
+            <ul aria-label="أمثلة على المجالات" style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px">
+                <?php foreach (array('أساسيات البرمجة', 'تطوير الويب', 'تطبيقات الموبايل', 'تطبيقات سطح المكتب', 'الأنظمة المدمجة', 'قواعد البيانات', 'الذكاء الاصطناعي', 'الأمن السيبراني', 'الشبكات', 'الدعم الفني', 'مايكروسوفت أوفيس') as $topic) { ?>
+                    <li style="background:#1d3348;border:1px solid #496078;border-radius:8px;padding:5px 10px;color:#f3f6fb;font-size:14px"><?php echo e($topic); ?></li>
+                <?php } ?>
+            </ul>
         </div>
     </div>
 </section>
@@ -117,7 +97,7 @@ age = <span class="tok-num">18</span>
         <div class="section__head">
             <div>
                 <h2>مجالات البرمجة</h2>
-                <p>من أساسيات البرمجة لحد الأمن السيبراني والذكاء الاصطناعي. اختاري مجالك وابدأي.</p>
+                <p>من أساسيات البرمجة لحد الأمن السيبراني والذكاء الاصطناعي. اختار مجالك وابدأ.</p>
             </div>
             <a class="section__link" href="fields.php">كل المجالات ←</a>
         </div>

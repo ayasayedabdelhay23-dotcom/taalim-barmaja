@@ -8,6 +8,6 @@ $_SESSION = array();
 session_destroy();
 
 session_start();
-set_flash('info', 'خرجتي من حسابك. نورتي في أي وقت.');
+set_flash('info', 'خرجت من حسابك. نوّرت في أي وقت.');
 
 redirect('index.php');

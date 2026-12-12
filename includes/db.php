@@ -21,7 +21,7 @@ function db()
             $pdo = new PDO($dsn, DB_USER, DB_PASS, $options);
         } catch (PDOException $e) {
             // رسالة واضحة بدل صفحة خطأ فاضية
-            die('مش قادر أتصل بقاعدة البيانات. راجعي بيانات config.php، وتأكدي إنك عملتي قاعدة بيانات اسمها taalim_barmaja.');
+            die('مش قادر أتصل بقاعدة البيانات. راجع بيانات config.php، واتأكد إنك عملتي قاعدة بيانات اسمها taalim_barmaja.');
         }
     }
 

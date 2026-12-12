@@ -12,7 +12,7 @@
             <a href="<?php echo $base; ?>courses.php">الكورسات</a>
             <a href="<?php echo $base; ?>languages.php">اللغات</a>
             <a href="<?php echo $base; ?>careers.php">المسارات الوظيفية</a>
-            <a href="<?php echo $base; ?>ai-chat.php">المساعد الذكي</a>
+            <a href="<?php echo $base; ?>assistant.php">المساعد الذكي</a>
             <a href="<?php echo $base; ?>signup.php">حساب جديد</a>
         </div>
         <div class="site-footer__meta">
@@ -25,7 +25,7 @@
 <?php if (empty($hide_ai_widget)) { ?>
 <div class="ai-widget" data-ai-widget>
     <button type="button" class="ai-widget__btn" data-ai-toggle aria-expanded="false"
-            aria-controls="ai-widget-panel" aria-label="افتحي المساعد الذكي" title="المساعد الذكي">
+            aria-controls="ai-widget-panel" aria-label="افتح المساعد الذكي" title="المساعد الذكي">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 9 9 0 0 1-3.8-.8L3 21l1.8-5.2A8.4 8.4 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.5 8.5 0 0 1 21 11.5z"></path>
@@ -40,13 +40,13 @@
         </div>
         <div class="ai-chat__log" data-ai-log>
             <div class="ai-msg ai-msg--bot">
-                <p>اسأليني عن أي حاجة في دروس الموقع، وأنا هجاوب من المحتوى نفسه.</p>
+                <p>اسألني عن أي حاجة في دروس الموقع، وأنا هجاوب من المحتوى نفسه.</p>
             </div>
         </div>
-        <form class="ai-chat__form" data-ai-form action="<?php echo $base; ?>ai-ask.php" method="post">
+        <form class="ai-chat__form" data-ai-form action="<?php echo $base; ?>answer.php" method="post">
             <?php echo csrf_field(); ?>
             <label class="sr-only" for="ai-widget-question">سؤالك</label>
-            <input type="text" id="ai-widget-question" name="question" maxlength="500" autocomplete="off" placeholder="اكتبي سؤالك..." required>
+            <input type="text" id="ai-widget-question" name="question" maxlength="500" autocomplete="off" placeholder="اكتب سؤالك..." required>
             <button class="btn btn--primary btn--sm" type="submit">إرسال</button>
         </form>
     </div>

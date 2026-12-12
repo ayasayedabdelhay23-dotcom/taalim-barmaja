@@ -63,7 +63,7 @@ require __DIR__ . '/includes/header.php';
     <?php if (!$exercises) { ?>
         <div class="empty">
             <h3>مفيش تمرين كود على الدرس ده</h3>
-            <p>ارجعي للدرس أو حلّي تمرين الاختيار من متعدد.</p>
+            <p>ارجع للدرس أو حل تمرين الاختيار من متعدد.</p>
             <a class="btn btn--ghost btn--sm" href="lesson.php?id=<?php echo (int) $lesson['id']; ?>">رجوع للدرس</a>
         </div>
     <?php } else { ?>

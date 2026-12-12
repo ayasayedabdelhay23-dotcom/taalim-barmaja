@@ -40,7 +40,7 @@ require __DIR__ . '/includes/header.php';
     </div>
 
     <?php if (!$exercises) { ?>
-        <div class="empty"><h3>مفيش تمرين على الدرس ده لسه</h3><p>ارجعي للدرس أو كمّلي الدرس اللي بعده.</p><a class="btn btn--ghost btn--sm" href="lesson.php?id=<?php echo (int) $lesson['id']; ?>">رجوع للدرس</a></div>
+        <div class="empty"><h3>مفيش تمرين على الدرس ده لسه</h3><p>ارجع للدرس أو كمّل الدرس اللي بعده.</p><a class="btn btn--ghost btn--sm" href="lesson.php?id=<?php echo (int) $lesson['id']; ?>">رجوع للدرس</a></div>
     <?php } else { ?>
         <form method="post" action="exercise.php?lesson_id=<?php echo (int) $lesson['id']; ?>" class="quiz">
             <?php echo csrf_field(); ?>
@@ -55,8 +55,8 @@ require __DIR__ . '/includes/header.php';
                     <?php } ?>
                 </div>
             <?php } ?>
-            <button class="btn btn--accent" type="submit">سلّمي الإجابات</button>
-            <?php if (!$user) { ?><p class="muted" style="margin-top:12px;">لازم تسجّلي دخول عشان نحفظ نتيجتك.</p><?php } ?>
+            <button class="btn btn--accent" type="submit">سلّم الإجابات</button>
+            <?php if (!$user) { ?><p class="muted" style="margin-top:12px;">لازم تسجّل دخول عشان نحفظ نتيجتك.</p><?php } ?>
         </form>
     <?php } ?>
 </div>

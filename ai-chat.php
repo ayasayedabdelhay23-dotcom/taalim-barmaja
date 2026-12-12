@@ -11,7 +11,7 @@ require __DIR__ . '/includes/header.php';
     <div class="ai-page">
         <div class="ai-page__head">
             <span class="ai-page__badge">مساعد الموقع</span>
-            <h1>اسألي أي سؤال عن محتوى الكورسات</h1>
+            <h1>اسأل أي سؤال عن محتوى الكورسات</h1>
             <p class="muted">المساعد بيجاوب من دروس الموقع نفسها. لو الموضوع مش موجود في الكورسات، هيقولك بصراحة.</p>
         </div>
 
@@ -25,7 +25,7 @@ require __DIR__ . '/includes/header.php';
         <div class="ai-chat" data-ai-chat>
             <div class="ai-chat__log" data-ai-log>
                 <div class="ai-msg ai-msg--bot">
-                    <p>أهلاً! أنا مساعد تعليم برمجة. اسأليني عن أي حاجة في دروس الموقع، زي «إيه هو المتغير في بايثون؟» أو «إزاي أعمل جدول في Excel؟».</p>
+                    <p>أهلاً! أنا مساعد تعليم برمجة. اسألني عن أي حاجة في دروس الموقع، زي «إيه هو المتغير في بايثون؟» أو «إزاي أعمل جدول في Excel؟».</p>
                 </div>
             </div>
 
@@ -33,8 +33,8 @@ require __DIR__ . '/includes/header.php';
                 <?php echo csrf_field(); ?>
                 <label class="sr-only" for="ai-question">سؤالك</label>
                 <input type="text" id="ai-question" name="question" maxlength="500" autocomplete="off"
-                       placeholder="اكتبي سؤالك هنا..." required>
-                <button class="btn btn--primary" type="submit">اسألي</button>
+                       placeholder="اكتب سؤالك هنا..." required>
+                <button class="btn btn--primary" type="submit">اسأل</button>
             </form>
             <p class="ai-chat__hint muted">
                 المساعد ده للأسئلة عن الكورسات ومجالات الموقع بس (برمجة، مايكروسوفت، إدخال بيانات، شبكات، دعم فني).

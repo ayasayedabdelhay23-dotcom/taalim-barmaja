@@ -19,7 +19,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['save_lesson'])) {
     $ytRaw  = trim(isset($_POST['youtube_id']) ? $_POST['youtube_id'] : '');
     $ytId   = youtube_id_from_input($ytRaw);
     if ($ytRaw !== '' && $ytId === null) {
-        set_flash('error', 'معرّف فيديو يوتيوب مش صحيح. الصقي اللينك كامل أو المعرّف (11 حرف).');
+        set_flash('error', 'معرّف فيديو يوتيوب مش صحيح. الصق اللينك كامل أو المعرّف (11 حرف).');
         redirect('lessons.php?course_id=' . $cid . ($lid ? '&edit=' . $lid : ''));
     }
     $now   = date('Y-m-d H:i:s');
@@ -75,7 +75,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['save_lesson'])) {
         }
         redirect('lessons.php?course_id=' . $cid);
     }
-    set_flash('error', $uploadError !== '' ? $uploadError : 'املأي العنوان والوصف والمحتوى.');
+    set_flash('error', $uploadError !== '' ? $uploadError : 'املا العنوان والوصف والمحتوى.');
     redirect('lessons.php?course_id=' . $cid);
 }
 
@@ -174,7 +174,7 @@ require __DIR__ . '/../includes/header.php';
             <div class="field">
                 <label for="youtube_id">فيديو يوتيوب (اختياري)</label>
                 <input type="text" id="youtube_id" name="youtube_id" value="<?php echo $edit ? e($edit['youtube_id']) : ''; ?>" dir="ltr" placeholder="https://www.youtube.com/watch?v=... أو المعرّف">
-                <div class="hint">الصقي لينك يوتيوب كامل والسكربت هياخد المعرّف لوحده، أو اكتبي المعرّف (11 حرف). سيبيه فاضي عشان تمسحي الفيديو. الفيديو بيتعرض من youtube-nocookie.com.</div>
+                <div class="hint">الصق لينك يوتيوب كامل والسكربت هياخد المعرّف لوحده، أو اكتب المعرّف (11 حرف). سيبه فاضي عشان تمسح الفيديو. الفيديو بيتعرض من youtube-nocookie.com.</div>
             </div>
             <div class="field">
                 <label for="video">فيديو الدرس (اختياري)</label>
@@ -182,7 +182,7 @@ require __DIR__ . '/../includes/header.php';
                 <div class="hint">
                     مسموح mp4 أو webm أو ogg، وأقصى حجم <?php echo (int) (defined('VIDEO_MAX_MB') ? VIDEO_MAX_MB : 60); ?> ميجا.
                     <?php if ($edit && !empty($edit['video_path'])) { ?>
-                        <br>فيه فيديو مرفوع بالفعل. <label style="display:inline-flex; gap:6px; align-items:center;"><input type="checkbox" name="remove_video" value="1" style="width:auto;"> احذفيه</label>
+                        <br>فيه فيديو مرفوع بالفعل. <label style="display:inline-flex; gap:6px; align-items:center;"><input type="checkbox" name="remove_video" value="1" style="width:auto;"> احذفه</label>
                     <?php } ?>
                 </div>
             </div>

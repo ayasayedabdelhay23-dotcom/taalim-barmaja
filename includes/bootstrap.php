@@ -9,7 +9,7 @@ if (session_status() === PHP_SESSION_NONE) {
 
 if (!file_exists(__DIR__ . '/../config.php')) {
     http_response_code(500);
-    die('مفيش ملف config.php. انسخي config.sample.php لملف اسمه config.php وعدّلي بيانات قاعدة البيانات.');
+    die('مفيش ملف config.php. انسخ config.sample.php لملف اسمه config.php وعدّل بيانات قاعدة البيانات.');
 }
 
 require_once __DIR__ . '/../config.php';

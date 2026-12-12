@@ -11,7 +11,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     if (isset($_POST['check_batch'])) {
         $done = video_check_batch($batchSize);
-        set_flash('success', 'اتفحص ' . (int) $done . ' فيديو. اضغطي تاني لو فيه المزيد.');
+        set_flash('success', 'اتفحص ' . (int) $done . ' فيديو. اضغط تاني لو فيه المزيد.');
         redirect('videos.php');
     }
 
@@ -85,7 +85,7 @@ require __DIR__ . '/../includes/header.php';
                         <td>
                             <form method="post" action="videos.php" style="margin:0;">
                                 <?php echo csrf_field(); ?>
-                                <button class="btn btn--ghost btn--sm" type="submit" name="check_one" value="<?php echo (int) $p['lesson_id']; ?>">أعيدي الفحص</button>
+                                <button class="btn btn--ghost btn--sm" type="submit" name="check_one" value="<?php echo (int) $p['lesson_id']; ?>">أعد الفحص</button>
                             </form>
                         </td>
                     </tr>
@@ -97,7 +97,7 @@ require __DIR__ . '/../includes/header.php';
         <div class="account-card" style="margin-bottom: 22px;">
             <p style="margin:0;">
                 <?php if ($summary['unchecked'] > 0) { ?>
-                    مفيش مشاكل لحد الآن، بس لسه فيه <?php echo (int) $summary['unchecked']; ?> فيديو ما اتفحصش. اضغطي «افحص دفعة» لحد ما يخلصوا.
+                    مفيش مشاكل لحد الآن، بس لسه فيه <?php echo (int) $summary['unchecked']; ?> فيديو ما اتفحصش. اضغط «افحص دفعة» لحد ما يخلصوا.
                 <?php } else { ?>
                     كل الفيديوهات اتفحصت ومفيش فيها مشكلة.
                 <?php } ?>
@@ -107,7 +107,7 @@ require __DIR__ . '/../includes/header.php';
 
     <p class="muted" style="font-size: 0.9rem;">
         ملحوظة: الفحص بيتأكد إن الفيديو موجود ومتاح للتضمين. إنه يشتغل جوّه مصر تحديدًا (حجب إقليمي) مش حاجة الفحص ده يقدر يثبتها؛
-        لو المشغّل ظهر فيه خطأ قدام الطلبة، اضغطي «أعيدي الفحص» على الدرس ده وابعتيه لنا.
+        لو المشغّل ظهر فيه خطأ قدام الطلبة، اضغط «أعد الفحص» على الدرس ده وابعته لنا.
     </p>
 </div>
 <?php require __DIR__ . '/../includes/footer.php'; ?>

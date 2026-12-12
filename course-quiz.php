@@ -34,9 +34,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($percent >= 60) {
         $cert = issue_certificate($user['id'], $course['id']);
         if ($cert) {
-            set_flash('success', 'مبروك! نجحتي في الامتحان وشهادتك جاهزة.');
+            set_flash('success', 'مبروك! نجحت في الامتحان وشهادتك جاهزة.');
         } else {
-            set_flash('success', 'نجحتي في الامتحان. كمّلي الدروس والتمارين عشان تستحقي الشهادة.');
+            set_flash('success', 'نجحت في الامتحان. كمّل الدروس والتمارين عشان تستحق الشهادة.');
         }
     }
 }
@@ -62,9 +62,9 @@ require __DIR__ . '/includes/header.php';
             <p class="muted"><?php echo (int) $percent; ?>%</p>
             <p>
                 <?php if ($percent >= 60) { ?>
-                    <span class="badge badge--done">ناجحة ✓</span>
+                    <span class="badge badge--done">ناجح ✓</span>
                 <?php } else { ?>
-                    <span class="status-pill status-pill--off">محتاجة إعادة</span>
+                    <span class="status-pill status-pill--off">يحتاج إعادة</span>
                 <?php } ?>
             </p>
             <div style="display:flex; gap:8px; flex-wrap:wrap;">
@@ -113,8 +113,8 @@ require __DIR__ . '/includes/header.php';
                     <?php } ?>
                 </div>
             <?php } ?>
-            <button class="btn btn--accent" type="submit">سلّمي الامتحان</button>
-            <?php if (!$user) { ?><p class="muted" style="margin-top:12px;">لازم تسجّلي دخول عشان نصحح ونحفظ نتيجتك.</p><?php } ?>
+            <button class="btn btn--accent" type="submit">سلّم الامتحان</button>
+            <?php if (!$user) { ?><p class="muted" style="margin-top:12px;">لازم تسجّل دخول عشان نصحح ونحفظ نتيجتك.</p><?php } ?>
         </form>
     <?php } ?>
 </div>

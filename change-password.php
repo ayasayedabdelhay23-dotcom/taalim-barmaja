@@ -33,7 +33,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $errors[] = 'كلمة السر الجديدة والتأكيد مش زي بعض.';
     }
     if ($new !== '' && $current !== '' && $new === $current) {
-        $errors[] = 'اختاري كلمة سر مختلفة عن القديمة.';
+        $errors[] = 'اختار كلمة سر مختلفة عن القديمة.';
     }
 
     if (!$errors) {
@@ -54,9 +54,9 @@ require __DIR__ . '/includes/header.php';
     <div class="auth-card">
         <h1>تغيير كلمة السر</h1>
         <?php if ((int) $user['must_change_password'] === 1) { ?>
-            <p class="muted">الحساب ده لسه بكلمة السر اللي اتحددت وقت التثبيت. غيّريها قبل ما تكمّلي.</p>
+            <p class="muted">الحساب ده لسه بكلمة السر اللي اتحددت وقت التثبيت. غيّرها قبل ما تكمّل.</p>
         <?php } else { ?>
-            <p class="muted">اختاري كلمة سر جديدة قوية.</p>
+            <p class="muted">اختار كلمة سر جديدة قوية.</p>
         <?php } ?>
 
         <?php if ($errors) { ?>

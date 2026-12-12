@@ -23,7 +23,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['save_course'])) {
             set_flash('success', 'الكورس الجديد اتضاف.');
         }
     } else {
-        set_flash('error', 'املأي اسم الكورس والوصف.');
+        set_flash('error', 'املا اسم الكورس والوصف.');
     }
     redirect('index.php');
 }

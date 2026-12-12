@@ -19,7 +19,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['complete'])) {
     csrf_check();
     require_login();
     mark_lesson_complete($user['id'], $lesson['id']);
-    set_flash('success', 'تمام! الدرس اتسجّل إنك خلّصتيه.');
+    set_flash('success', 'تمام! الدرس اتسجّل إنك خلّصته.');
     redirect('lesson.php?id=' . (int) $lesson['id']);
 }
 
@@ -84,7 +84,7 @@ require __DIR__ . '/includes/header.php';
                     <?php if ($user && (is_admin() || is_enrolled($user['id'], $lesson['course_id']))) { ?>
                         <video class="video-player" controls preload="metadata" src="video.php?id=<?php echo (int) $lesson['id']; ?>"></video>
                     <?php } else { ?>
-                        <p class="muted" style="margin:0;">الفيديو متاح للمسجلين في الكورس. <a href="login.php">سجّلي دخول</a> أو <a href="course.php?id=<?php echo (int) $lesson['course_id']; ?>">التحقي بالكورس</a>.</p>
+                        <p class="muted" style="margin:0;">الفيديو متاح للمسجلين في الكورس. <a href="login.php">سجّل دخول</a> أو <a href="course.php?id=<?php echo (int) $lesson['course_id']; ?>">التحق بالكورس</a>.</p>
                     <?php } ?>
                 </div>
             <?php } elseif (!empty($lesson['video_url'])) { ?>
@@ -95,7 +95,7 @@ require __DIR__ . '/includes/header.php';
             <?php } ?>
             <?php if ($objectives) { ?>
                 <div class="objectives">
-                    <h2 class="objectives__title">في نهاية الدرس هتكون قادرة على</h2>
+                    <h2 class="objectives__title">في نهاية الدرس هتقدر</h2>
                     <ul>
                         <?php foreach ($objectives as $objective) { ?>
                             <li><?php echo e($objective); ?></li>
@@ -109,7 +109,7 @@ require __DIR__ . '/includes/header.php';
                     <div class="code-block">
                         <div class="code-block__head">
                             <span>مثال عملي</span>
-                            <span class="code-block__hint">جرّبيه في صفحة تمارين الكود</span>
+                            <span class="code-block__hint">جرّبه في صفحة تمارين الكود</span>
                         </div>
                         <pre><code id="example-code" dir="ltr"><?php echo code_esc($lesson['example_code']); ?></code></pre>
                     </div>
@@ -133,21 +133,21 @@ require __DIR__ . '/includes/header.php';
             <div class="lesson-actions">
                 <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
                     <?php if ($is_done) { ?>
-                        <span class="done-flag">✓ خلّصتي الدرس ده</span>
+                        <span class="done-flag">✓ خلّصت الدرس ده</span>
                     <?php } elseif ($user) { ?>
                         <form method="post" action="lesson.php?id=<?php echo (int) $lesson['id']; ?>">
                             <?php echo csrf_field(); ?>
                             <button class="btn btn--accent" type="submit" name="complete" value="1">علّم الدرس كـ مكتمل</button>
                         </form>
                     <?php } else { ?>
-                        <a class="btn btn--accent" href="login.php">سجّلي دخول عشان تحفظي تقدمك</a>
+                        <a class="btn btn--accent" href="login.php">سجّل دخول عشان تحفظ تقدمك</a>
                     <?php } ?>
                     <?php if ($exercises) { ?>
-                        <a class="btn btn--primary" href="exercise.php?lesson_id=<?php echo (int) $lesson['id']; ?>"><?php echo $best ? 'أعيدي التمرين' : 'حل التمرين'; ?></a>
+                        <a class="btn btn--primary" href="exercise.php?lesson_id=<?php echo (int) $lesson['id']; ?>"><?php echo $best ? 'أعد التمرين' : 'حل التمرين'; ?></a>
                     <?php } ?>
                     <?php $codeExercises = get_code_exercises($lesson['id']); ?>
                     <?php if ($codeExercises) { ?>
-                        <a class="btn btn--primary" href="code-exercise.php?lesson_id=<?php echo (int) $lesson['id']; ?>">اكتبي كود</a>
+                        <a class="btn btn--primary" href="code-exercise.php?lesson_id=<?php echo (int) $lesson['id']; ?>">اكتب كود</a>
                     <?php } ?>
                 </div>
                 <div class="lesson-pager">
@@ -174,7 +174,7 @@ require __DIR__ . '/includes/header.php';
                     <?php } ?>
                 </ul>
                 <?php if ($user) { $p = course_progress($user['id'], $lesson['course_id']); ?>
-                    <div class="aside-progress">خلّصتي <?php echo (int) $p['done']; ?> من <?php echo (int) $p['total']; ?> درس في الكورس</div>
+                    <div class="aside-progress">خلّصت <?php echo (int) $p['done']; ?> من <?php echo (int) $p['total']; ?> درس في الكورس</div>
                 <?php } ?>
             </div>
         </aside>

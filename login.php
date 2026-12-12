@@ -18,7 +18,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $password = isset($_POST['password']) ? $_POST['password'] : '';
 
     if ($email === '' || $password === '') {
-        $error = 'اكتبي الإيميل وكلمة السر.';
+        $error = 'اكتب الإيميل وكلمة السر.';
     } else {
         $stmt = db()->prepare('SELECT id, name, password_hash, role, must_change_password FROM users WHERE email = ?');
         $stmt->execute(array($email));
@@ -34,7 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 redirect('change-password.php');
             }
 
-            set_flash('success', 'أهلاً بيكي تاني يا ' . $user['name'] . '!');
+            set_flash('success', 'أهلاً بيك تاني يا ' . $user['name'] . '!');
             redirect($user['role'] === 'admin' ? 'admin/index.php' : 'account.php');
         }
 
@@ -51,7 +51,7 @@ require __DIR__ . '/includes/header.php';
 <div class="container auth-wrap">
     <div class="auth-card">
         <h1>تسجيل الدخول</h1>
-        <p class="muted">ادخلي عشان تكمّلي من الدرس اللي وقفتي عنده.</p>
+        <p class="muted">ادخل عشان تكمّل من الدرس اللي وقفت عنده.</p>
 
         <?php if ($error !== '') { ?>
             <div class="form-errors"><?php echo e($error); ?></div>
@@ -73,15 +73,15 @@ require __DIR__ . '/includes/header.php';
             <button class="btn btn--primary btn--block" type="submit">دخول</button>
         </form>
 
-        <p class="auth-foot">لسه معندكيش حساب؟ <a href="signup.php">اعملي حساب جديد</a></p>
+        <p class="auth-foot">لسه معندكش حساب؟ <a href="signup.php">اعمل حساب جديد</a></p>
     </div>
 
     <div class="auth-side">
-        <h2>أهلاً بيكي تاني.</h2>
-        <p>كل درس بتخلّصيه بيتسجّل في حسابك، عشان تعرفي إنتي وصلتي لفين في الكورس.</p>
+        <h2>أهلاً بيك تاني.</h2>
+        <p>كل درس بتخلّصه بيتسجّل في حسابك، عشان تعرف إنت وصلت لفين في الكورس.</p>
         <ul class="auth-list">
-            <li>كمّلي من أول درس لسه مخلصتيهوش</li>
-            <li>شوفي نسبة إنجازك في الكورس</li>
+            <li>كمّل من أول درس لسه مخلصتوش</li>
+            <li>شوف نسبة إنجازك في الكورس</li>
             <li>تقدّمك محفوظ في قاعدة بيانات الموقع</li>
         </ul>
     </div>

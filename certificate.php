@@ -9,7 +9,7 @@ $base = ''; $active = 'account'; $page_title = 'شهادة إتمام';
 require __DIR__ . '/includes/header.php';
 
 if (!$cert) {
-    echo '<section class="section"><div class="container"><div class="empty"><h3>الشهادة مش موجودة</h3><p>تأكدي من كود الشهادة.</p><a class="btn btn--primary btn--sm" href="account.php">حسابي</a></div></div></section>';
+    echo '<section class="section"><div class="container"><div class="empty"><h3>الشهادة مش موجودة</h3><p>اتأكد من كود الشهادة.</p><a class="btn btn--primary btn--sm" href="account.php">حسابي</a></div></div></section>';
     require __DIR__ . '/includes/footer.php';
     exit;
 }

@@ -18,10 +18,12 @@ require __DIR__ . '/includes/header.php';
         <div class="section__head">
             <div>
                 <h2>مجالات البرمجة</h2>
-                <p><?php echo count($fields); ?> مجال، كل مجال فيه كورساته ودروسه. اختاري اللي يشدك وابدأي.</p>
+                <p><?php echo count($fields); ?> مجال في الكتالوج. اختار المجال اللي يشدك وشوف الكورسات المتاحة.</p>
             </div>
-            <form class="search-form" method="get" action="search.php" style="flex: 0 1 320px;">
-                <input type="search" name="q" placeholder="دوّري على مجال أو درس" aria-label="بحث">
+        </div>
+        <div class="toolbar">
+            <form class="search-form" method="get" action="search.php">
+                <input type="search" name="q" placeholder="دوّر على مجال أو درس" aria-label="بحث في المجالات والدروس">
                 <button class="btn btn--primary btn--sm" type="submit">بحث</button>
             </form>
         </div>
@@ -43,7 +45,7 @@ require __DIR__ . '/includes/header.php';
         <div class="cta" style="margin-top: 40px;">
             <div>
                 <h2>مش لاقي مجالك؟</h2>
-                <p>الكتالوج بيزيد كل أسبوع. جرّبي البحث، أو شوفي مرجع اللغات والمسارات الوظيفية.</p>
+                <p>جرّب البحث، أو شوف مرجع اللغات والمسارات الوظيفية.</p>
             </div>
             <div style="display:flex; gap:10px; flex-wrap:wrap;">
                 <a class="btn btn--accent" href="languages.php">مرجع اللغات</a>

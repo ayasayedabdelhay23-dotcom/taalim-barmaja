@@ -58,7 +58,7 @@ $flash      = take_flash();
 
         <div class="header-actions">
             <?php if ($user) { ?>
-                <span class="user-chip" title="مسجّلة دخول">
+                <span class="user-chip" title="تسجيل الدخول نشط">
                     <span class="user-chip__dot" aria-hidden="true"></span>
                     <?php echo e($user['name']); ?>
                 </span>

@@ -22,7 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['save_field'])) {
         redirect('fields.php');
     }
     if ($name === '' || $tag === '' || $desc === '') {
-        set_flash('error', 'املأي الاسم والوصف المختصر والوصف.');
+        set_flash('error', 'املا الاسم والوصف المختصر والوصف.');
         redirect('fields.php');
     }
 

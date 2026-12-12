@@ -12,8 +12,10 @@ require __DIR__ . '/includes/header.php';
                 <h2>مرجع لغات البرمجة</h2>
                 <p><?php echo count($languages); ?> لغة، كل واحدة بمجال استخدامها ومستوى صعوبتها.</p>
             </div>
-            <form class="search-form" method="get" action="search.php" style="flex: 0 1 300px;">
-                <input type="search" name="q" placeholder="دوّري على لغة" aria-label="بحث">
+        </div>
+        <div class="toolbar">
+            <form class="search-form" method="get" action="search.php">
+                <input type="search" name="q" placeholder="دوّر على لغة" aria-label="بحث عن لغة برمجة">
                 <button class="btn btn--primary btn--sm" type="submit">بحث</button>
             </form>
         </div>

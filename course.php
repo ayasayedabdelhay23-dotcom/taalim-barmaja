@@ -19,7 +19,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['enroll'])) {
     csrf_check();
     require_login();
     enroll($user['id'], $course['id']);
-    set_flash('success', 'اتسجلتي في الكورس. ابدأي من الدرس الأول.');
+    set_flash('success', 'اتسجلت في الكورس. ابدأ من الدرس الأول.');
     redirect('course.php?id=' . (int) $course['id']);
 }
 
@@ -43,25 +43,25 @@ require __DIR__ . '/includes/header.php';
         <div class="lesson-meta">
             <span class="badge<?php echo $course['level'] === 'intermediate' ? ' badge--mid' : ($course['level'] === 'advanced' ? ' badge--adv' : ''); ?>"><?php echo e(level_label($course['level'])); ?></span>
             <span><?php echo count($lessons); ?> درس</span>
-            <?php if ($enrolled) { ?><span class="badge badge--done">مسجّلة في الكورس</span><?php } ?>
+            <?php if ($enrolled) { ?><span class="badge badge--done">تم التسجيل في الكورس</span><?php } ?>
         </div>
         <p class="hero__lead" style="margin-top: 14px;"><?php echo e($course['description']); ?></p>
         <div class="hero__actions">
             <?php if ($enrolled) { ?>
-                <?php if ($first) { ?><a class="btn btn--accent" href="lesson.php?id=<?php echo (int) $first['id']; ?>">ابدأي الدرس الأول</a><?php } ?>
+                <?php if ($first) { ?><a class="btn btn--accent" href="lesson.php?id=<?php echo (int) $first['id']; ?>">ابدأ الدرس الأول</a><?php } ?>
             <?php } elseif ($user) { ?>
                 <form method="post" action="course.php?id=<?php echo (int) $course['id']; ?>">
                     <?php echo csrf_field(); ?>
-                    <button class="btn btn--accent" type="submit" name="enroll" value="1">التحقي بالكورس</button>
+                    <button class="btn btn--accent" type="submit" name="enroll" value="1">التحق بالكورس</button>
                 </form>
             <?php } else { ?>
-                <a class="btn btn--accent" href="login.php">سجّلي دخول عشان تلتحقي</a>
+                <a class="btn btn--accent" href="login.php">سجّل دخول عشان تلتحق</a>
             <?php } ?>
             <?php if ($cert) { ?><a class="btn btn--ghost" href="certificate.php?code=<?php echo e($cert['code']); ?>">شهادة إتمام الكورس</a><?php } ?>
         </div>
         <?php if ($enrolled) { ?>
             <div class="progress-bar" style="max-width: 420px;"><span style="width: <?php echo (int) $progress['percent']; ?>%"></span></div>
-            <p class="muted" style="margin: 8px 0 0;">خلّصتي <?php echo (int) $progress['done']; ?> من <?php echo (int) $progress['total']; ?> درس (<?php echo (int) $progress['percent']; ?>%).</p>
+            <p class="muted" style="margin: 8px 0 0;">خلّصت <?php echo (int) $progress['done']; ?> من <?php echo (int) $progress['total']; ?> درس (<?php echo (int) $progress['percent']; ?>%).</p>
         <?php } ?>
     </div>
     <div class="lesson-layout">
@@ -129,7 +129,7 @@ require __DIR__ . '/includes/header.php';
                         <?php if ($quizBest) { ?>
                             <span class="badge badge--done">أفضل نتيجة <?php echo (int) $quizBest['score']; ?>/<?php echo (int) $quizBest['total']; ?></span>
                         <?php } ?>
-                        <a class="btn btn--accent btn--sm" href="course-quiz.php?course_id=<?php echo (int) $course['id']; ?>">ابدأي الامتحان</a>
+                        <a class="btn btn--accent btn--sm" href="course-quiz.php?course_id=<?php echo (int) $course['id']; ?>">ابدأ الامتحان</a>
                     </div>
                 </div>
             <?php } ?>
@@ -143,7 +143,7 @@ require __DIR__ . '/includes/header.php';
                     <li><span>متابعة الدروس بالترتيب</span></li>
                     <li><span>حل تمرين كل درس للتحقق من الفهم</span></li>
                 </ul>
-                <div class="aside-progress">الكورس بيمنحك شهادة إتمام بعد ما تخلّصي كل الدروس وتنجحي في التمارين.</div>
+                <div class="aside-progress">الكورس بيمنحك شهادة إتمام بعد ما تخلّص كل الدروس وتنجح في التمارين.</div>
             </div>
         </aside>
     </div>
